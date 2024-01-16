@@ -14,7 +14,9 @@ Lithostitched 1.1 introduces several useful utilities for structures. These incl
 
 ## Structure Types
 
-Lithostitched adds one new structure type: the *Alternate Jigsaw* structure. Here's an example structure format that uses it:
+Lithostitched adds one new structure type: the *Alternate Jigsaw* structure. It's more optimized than vanilla, specifically when the `weight` values for elements in a template pool are high. In vanilla each element can get tested up to `weight` times to see if it can be placed, while the Lithostitched implementation will only run the test once.
+
+Here's an example structure format that uses it:
 
 ```json
 {
@@ -53,8 +55,6 @@ Lithostitched adds one new structure type: the *Alternate Jigsaw* structure. Her
 ```
 
 It's similar to the vanilla jigsaw structure with a few changes:
-
-- It's more optimized than vanilla, specifically when the `weight` values for elements in a template pool are high. In vanilla each element can get tested up to `weight` times to see if it can be placed, while the Lithostitched implementation will only run the test once.
 
 - The type for the structure is `lithostitched:jigsaw`, not `minecraft:jigsaw`
 
