@@ -10,7 +10,7 @@ d. [Block Entity Modifier Types](#block-entity-modifier-types)
 
 ## Introduction
 
-Lithostitched introduces several useful utilities for structures. These include an alternate jigsaw structure type with additional features and several useful structure processors and block entity modifiers.
+Lithostitched 1.1 introduces several useful utilities for structures. These include an alternate jigsaw structure type with additional features and several useful structure processors and block entity modifiers.
 
 ## Structure Types
 
