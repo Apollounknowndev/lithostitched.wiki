@@ -65,7 +65,57 @@ It's similar to the vanilla jigsaw structure with a few changes:
 
 ## Processor Types
 
-🚧 Under Construction!
+Lithostitched adds three new structure processor types.
+
+### `reference`
+
+The `reference` processor type applies processor list(s) from other files to the structure piece.
+
+```json
+{
+  "processor_type": "lithostitched:apply_random",
+  "processor_lists": [
+    "example:some_other_processor_a",
+    "example:some_other_processor_b"
+  ]
+}
+```
+
+- `processor_lists`: Either a single processor list, a list of processor lists, or a processor list tag (yes, you can make those) that dictates what processor lists are applied. These are run in order.
+
+### `apply_random`
+
+The `apply_random` processor type applies one processor list at random from a list.
+
+```json
+{
+  "processor_type": "lithostitched:apply_random",
+  "processor_lists": [
+    "example:some_other_processor_a",
+    "example:some_other_processor_b"
+  ]
+}
+```
+
+- `processor_lists`: Either a single processor list, a list of processor lists, or a processor list tag (yes, you can make those) that dictates what processor lists can be used. Each entry has an equal chance of being selected.
+
+### `block_swap`
+
+The `block_swap` processor type swaps blocks out for other blocks directly, copying over block states when possible.
+
+```json
+{
+  "processor_type": "lithostitched:block_swap",
+  "blocks": {
+    "minecraft:stone_bricks": "minecraft:deepslate_bricks",
+    "minecraft:stone_brick_slab": "minecraft:deepslate_brick_slab",
+    "minecraft:stone_brick_stair": "minecraft:deepslate_brick_stair",
+    "minecraft:stone_brick_wall": "minecraft:deepslate_brick_wall"
+  }
+}
+```
+
+- `blocks`: A map of block ids to block ids to determine which blocks get swapped with what other blocks. In the above example, all stone bricks (plus the slab/stair/wall variants) are replaced by their deepslate equivalents with their block states copied over.
 
 ## Block Entity Modifier Types
 
