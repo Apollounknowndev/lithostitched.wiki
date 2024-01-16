@@ -54,6 +54,8 @@ Lithostitched adds one new structure type: the *Alternate Jigsaw* structure. Her
 
 It's similar to the vanilla jigsaw structure with a few changes:
 
+- It's more optimized than vanilla, specifically when the `weight` values for elements in a template pool are high. In vanilla each element can get tested up to `weight` times to see if it can be placed, while the Lithostitched implementation will only run the test once.
+
 - The type for the structure is `lithostitched:jigsaw`, not `minecraft:jigsaw`
 
 - The `size` field is an integer provider. You can still put in values directly such as `"size": 7`, but you can also put in different integer providers to have varying max depths per structure.
