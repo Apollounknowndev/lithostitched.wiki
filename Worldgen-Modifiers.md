@@ -16,6 +16,8 @@ Lithostitched 1.0 introduces worldgen modifiers, a system where datapacks and mo
 
 Worldgen modifiers are stored in the `lithostitched/worldgen_modifier` folder of the `data/(namespace)` folder. This means that a worldgen modifier with the identifier `foo:bar` is stored in `data/foo/lithostitched/worldgen_modifier/bar.json`.
 
+If you don't want to write out the files manually, you can use the worldgen modifier generator on [misode.github.io](https://misode.github.io/lithostitched/worldgen-modifier/) to create them for you!
+
 Here's an example worldgen modifier:
 
 ```json
