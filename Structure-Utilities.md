@@ -41,6 +41,9 @@ Here's an example structure format that uses it:
   "use_expansion_hack": false,
   "guaranteed_elements": [
     {
+      "predicate": {
+        "type": "lithostitched:true"
+      },
       "element": {
         "element_type": "minecraft:single_pool_element",
         "projection": "rigid",
@@ -61,6 +64,7 @@ It's similar to the vanilla jigsaw structure with a few changes:
 - The `size` field is an integer provider. You can still put in values directly such as `"size": 7`, but you can also put in different integer providers to have varying max depths per structure.
 
 - There's a new `guaranteed_elements` field, holding a list of elements that will have their generation guaranteed in the structure. The format for a guaranteed element is as follows:
+  - `predicate`: A [modifier predicate](https://github.com/Apollounknowndev/lithostitched/wiki/Worldgen-Modifiers#modifier-predicates) that must pass for the guaranteed element to be added to the structure.
   - `element`: The template pool element that will be guaranteed in the structure. This is in the same format as in template pool files.
   - `acceptable_pools`: Either a single template pool, a list of template pools, or a template pool tag (yes, you can make those) that dictates what template pools can be overridden by the guaranteed element placement.
   - `min_depth`: The minimum depth in the structure that the element can attempt to be placed at.
@@ -118,6 +122,28 @@ The `block_swap` processor type swaps blocks out for other blocks directly, copy
 ```
 
 - `blocks`: A map of block ids to block ids to determine which blocks get swapped with what other blocks. In the above example, all stone bricks (plus the slab/stair/wall variants) are replaced by their deepslate equivalents with their block states copied over.
+
+### `condition`
+
+The `condition` processor type applies a processor if a modifier predicate is met.
+
+```json
+{
+  "processor_type": "lithostitched:condition",
+  "predicate": {
+    "type": "lithostitched:mod_loaded",
+    "mod_id": "terralith"
+  },
+  "processor": {
+    "processor_type": "minecraft:protected_blocks",
+    "value": "#minecraft:features_cannot_replace"
+  }
+}
+```
+
+- `predicate`: The [modifier predicate](https://github.com/Apollounknowndev/lithostitched/wiki/Worldgen-Modifiers#modifier-predicates) that must pass for the processor to be ran.
+- `processor`: The processor to apply if the predicate is met. 
+
 
 ## Block Entity Modifier Types
 
