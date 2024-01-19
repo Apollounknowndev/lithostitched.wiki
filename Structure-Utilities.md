@@ -103,7 +103,7 @@ The `reference` processor type applies processor list(s) from other files to the
 
 ```json
 {
-  "processor_type": "lithostitched:apply_random",
+  "processor_type": "lithostitched:reference",
   "processor_lists": [
     "example:some_other_processor_a",
     "example:some_other_processor_b"
@@ -120,14 +120,20 @@ The `apply_random` processor type applies one processor list at random from a li
 ```json
 {
   "processor_type": "lithostitched:apply_random",
-  "processor_lists": [
-    "example:some_other_processor_a",
-    "example:some_other_processor_b"
+  "modifiers": [
+    {
+      "weight": 3,
+      "data": "example:some_other_processor_a"
+    },
+    {
+      "weight": 5,
+      "data": "example:some_other_processor_b"
+    }
   ]
 }
 ```
 
-- `processor_lists`: Either a single processor list, a list of processor lists, or a processor list tag (yes, you can make those) that dictates what processor lists can be used. Each entry has an equal chance of being selected.
+- `processor_lists`: A weighted list of processor lists. Only one processor list from the list will be applied.
 
 ### `block_swap`
 
