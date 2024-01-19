@@ -89,7 +89,7 @@ The `guaranteed` pool element type forces a certain number of a pool element to 
 ```
 
 - `delegate`: The pool element that will actually be placed in the world. It cannot be another custom Lithostitched pool element type.
-- `count`: The number of times the element can generate in each instance of a structure. 
+- `count`: The number of times the element will generate in each instance of a structure. 
 - `min_depth`: The minimum depth in the structure that the element can be placed in. This can be used to ensure that a guaranteed piece doesn't generate too close to the starting piece.
 
 
