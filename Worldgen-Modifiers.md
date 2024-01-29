@@ -384,6 +384,8 @@ The built-in modifier types are as follows:
 
 Modifier phases exist so worldgen modifiers that complete different actions run in a consistent order. Modifiers that remove features from biomes will always run after all modifier that add features to biomes, for example. Modifiers that share a phase are not guaranteed to run in a consistent order. 
 
+These are not normally exposed to datapacks and are meant for internal use to be set by each modifier type.
+
 The modifier phases are as follows:
 
 - `none`: Phase for modifiers to never apply. Useful for modifiers that don't use the regular modifier system for applying modifications, like Forge biome modifiers and the AddSurfaceRule modifier.
