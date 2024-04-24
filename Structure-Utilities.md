@@ -6,9 +6,11 @@ b. [Structure Types](#structure-types)
 
 c. [Pool Element Types](#pool-element-types)
 
-d. [Processor Types](#processor-types)
+d. [Pool Alias Types](#pool-alias-types)
 
-e. [Block Entity Modifier Types](#block-entity-modifier-types)
+e. [Processor Types](#processor-types)
+
+f. [Block Entity Modifier Types](#block-entity-modifier-types)
 
 ## Introduction
 
@@ -91,6 +93,27 @@ The `guaranteed` pool element type forces a certain number of a pool element to 
 - `delegate`: The pool element that will actually be placed in the world. It cannot be another custom Lithostitched pool element type.
 - `count`: The number of times the element will generate in each instance of a structure. 
 - `min_depth`: The minimum depth in the structure that the element can be placed in. This can be used to ensure that a guaranteed piece doesn't generate too close to the starting piece.
+
+## Pool Alias Types
+
+Lithostitched adds a single new pool alias type: `apply_with_chance`. The `apply_with_chance` pool alias type applies given pool aliases if a random chance is met.
+
+```json
+{
+  "type": "lithostitched:apply_with_chance",
+  "chance": 0.75,
+  "pool_aliases": [
+    {
+      "type": "minecraft:direct",
+      "alias": "minecraft:trial_chambers/spawner/contents/ranged",
+      "target": "minecraft:trial_chambers/spawner/ranged/stray"
+    }
+  ]
+}
+```
+
+- `chance`: The chance to apply the pool aliases per instance of the structure. Float between 0.0 and 1.0 (inclusive).
+- `pool_alias`: The list of pool aliases to apply.
 
 
 ## Processor Types
