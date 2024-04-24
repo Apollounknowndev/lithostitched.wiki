@@ -240,6 +240,29 @@ The `add_template_pool_elements` modifier adds template pool elements to a templ
 - `template_pool`: The template pool the elements should be added to.
 - `elements`: A list of template pool elements, with the same format as the `elements` field in template pool files.
 
+### `add_pool_aliases`
+
+**Only in 1.20.5 and above!**
+
+The `add_pool_aliases` modifier adds pool alias bindings to a given jigsaw structure.
+
+```json
+{
+  "type": "lithostitched:add_pool_aliases",
+  "structure": "minecraft:trial_chambers",
+  "pool_aliases": [
+    {
+      "type": "minecraft:direct",
+      "alias": "minecraft:trial_chambers/spawner/contents/melee",
+      "target": "minecraft:trial_chambers/spawner/ranged/stray"
+    }
+  ]
+}
+```
+
+- `structure`: The structure to add the pool aliases to. **Must be a jigsaw structure, vanilla or Lithostitched!**
+- `pool_aliases`: The list of pool aliases to add to the structure.
+
 ### `add_surface_rule`
 
 The `add_surface_rule` modifier adds surface rule data to dimension(s).
