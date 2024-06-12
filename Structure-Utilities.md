@@ -178,6 +178,8 @@ The `block_swap` processor type swaps blocks out for other blocks directly, copy
 
 ### `condition`
 
+> ⚠️ Removed in 1.21! Use the `reference` processor type and load conditions to get the same functionality.
+
 The `condition` processor type applies a processor if a modifier predicate is met.
 
 ```json
