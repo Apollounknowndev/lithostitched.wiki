@@ -38,6 +38,7 @@ Here's an example worldgen modifier:
 
 All worldgen modifiers have two fields:
 - `type`, which is the identifier of the modifier type.
+> ⚠️ Modifier predicates are gone in 1.21! Use the load conditions to get the same functionality.
 - `predicate`, which is a [modifier predicate](#modifier-predicates). The predicate must pass for the modifier to be applied. Optional field, if left empty the modifier will always apply.
 
 Further fields are defined based on the `type` field. For the `lithostitched:remove_features` type, there's three additional fields: `biomes`, `features`, and `step`.
@@ -326,6 +327,8 @@ This modifier type has no further fields.
 
 ## Adding New Modifier Types
 
+> ⚠️ Outdated as of 1.21! New guide for adding new modifier types will release at Some Point™️.
+
 Mods can introduce modifier types for their own purposes. To do this, a new class should be added that extends `Modifier`.
 
 In the most basic form, it looks like this:
@@ -372,6 +375,8 @@ public class TestForgeBiomeModifier extends AbstractBiomeModifier {
 The constructor for the modifier returns a modifier predicate and an equivalent Forge biome modifier. The equivalent Forge biome modifier is running the biome modifications, not Lithostitched.
 
 ## Modifier Predicates
+
+> ⚠️ Modifier predicates are gone in 1.21! Use the load conditions to get the same functionality.
 
 Modifier predicates are a subsystem of the modifier system. They are used to determine when modifiers should be applied. Lithostitched comes with generic operations and a mod loaded predicate.
 
