@@ -4,21 +4,27 @@ a. [Introduction](#introduction)
 
 b. [Structure Types](#structure-types)
 
-c. [Pool Element Types](#pool-element-types)
+c. [Structure Conditions](#structure-conditions)
 
-d. [Pool Alias Types](#pool-alias-types)
+d. [Pool Element Types](#pool-element-types)
 
-e. [Processor Types](#processor-types)
+e. [Pool Alias Types](#pool-alias-types)
 
-f. [Block Entity Modifier Types](#block-entity-modifier-types)
+f. [Processor Types](#processor-types)
+
+g. [Block Entity Modifier Types](#block-entity-modifier-types)
 
 ## Introduction
 
-Lithostitched 1.1 introduces several useful utilities for structures. These include an alternate jigsaw structure type with additional features and several useful structure processors and block entity modifiers.
+Lithostitched introduces several useful utilities for structures. These include an alternate jigsaw structure type with additional features and several useful structure processors and block entity modifiers.
 
 ## Structure Types
 
-Lithostitched adds one new structure type: the *Alternate Jigsaw* structure. It's more optimized than vanilla, specifically when the `weight` values for elements in a template pool are high. In vanilla each element can get tested up to `weight` times to see if it can be placed, while the Lithostitched implementation will only run the test once.
+Lithostitched adds two new structure types.
+
+### `jigsaw`
+
+Lithostitched introduces an alternative jigsaw structure type. It's more optimized than vanilla, specifically when the `weight` values for elements in a template pool are high. In vanilla each element can get tested up to `weight` times to see if it can be placed, while the Lithostitched implementation will only run the test once.
 
 Here's an example structure format that uses it:
 
@@ -47,6 +53,90 @@ Here's an example structure format that uses it:
 ```
 
 It's very similar to the vanilla jigsaw structure, with the only notable change being that the `size` field is an integer provider. You can still put in values directly such as `"size": 7`, but you can also put in different integer providers to have varying max depths per structure.
+
+### Delegating
+
+> ⚠️ Only present in 1.21!
+
+Lithostitched introduces a system for more refined spawning conditions for structures. To use these, you'll need to use the `lithostitched:delegating` structure type.
+
+```json
+{
+  "type": "lithostitched:delegating",
+  "delegate": {
+    "type": "minecraft:jungle_temple",
+    "biomes": "#minecraft:has_structure/jungle_temple",
+    "step": "surface_structures",
+    "spawn_overrides": {}
+  },
+  "spawn_condition": {
+    "type": "lithostitched:sample_density",
+    "density_function": "minecraft:overworld/erosion",
+    "min_inclusive": 0.225,
+    "max_inclusive": 0.425
+  }
+}
+```
+
+- `delegate`: The delegate structure. Can either be an inlined structure or a reference to a structure json file.
+- `spawn_condition`: The spawn condition for the structure. See below for details.
+
+## Structure Conditions
+
+> ⚠️ Only present in 1.21!
+
+Structures can be given more refined spawning conditions with the [Delegating](#delegating) structure type. Below is the list of available structure conditions.
+
+### `true`
+
+Always passes. No further fields.
+
+### `all_of`
+
+Checks a list of structure conditions. If all pass, this passes.
+
+- `conditions`: The list of conditions to check.
+
+### `any_of`
+
+Checks a list of structure conditions. If any pass, this passes.
+
+- `conditions`: The list of conditions to check.
+
+### `not`
+
+Inverts the supplied condition. If the condition fails, this passes.
+
+- `condition`: The structure conditions to invert.
+
+### `offset`
+
+Offsets the block position where the condition is checked.
+
+- `condition`: The structure conditions to check.
+- `offset`: The block pos for the offset, as a list of 3 ints.
+
+### `height_filter`
+
+Checks if the current position is within a certain range.
+
+- `min_inclusive`: The minimum allowed height. Defaults to the bottom of the world.
+- `max_inclusive`: The maximum allowed height. Defaults to the top of the world.
+
+### `in_biome`
+
+Checks if the current position is in certain biome(s).
+
+- `biomes`: A biome, list of biomes, or biome tag to check.
+
+### `sample_density`
+
+Checks if the result of a density function at the current position falls between certain values.
+
+- `min_inclusive`: The minimum allowed density. If omitted, there is no minimum.
+- `max_inclusive`: The maximum allowed density. If omitted, there is no maximum.
+
+### 
 
 ## Pool Element Types
 
