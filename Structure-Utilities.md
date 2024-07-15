@@ -233,6 +233,7 @@ The `apply_random` processor type applies one processor list at random from a li
 ```json
 {
   "processor_type": "lithostitched:apply_random",
+  "mode": "per_block",
   "modifiers": [
     {
       "weight": 3,
@@ -246,6 +247,7 @@ The `apply_random` processor type applies one processor list at random from a li
 }
 ```
 
+- `mode`: Determines the mode of the randomness. `per_piece` will choose a processor list to apply to each instance of a piece, while `per_block` will choose a processor list to apply to each block in each piece.
 - `processor_lists`: A weighted list of processor lists. Only one processor list from the list will be applied.
 
 ### `block_swap`
