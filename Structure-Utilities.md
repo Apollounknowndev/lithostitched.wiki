@@ -234,7 +234,7 @@ The `apply_random` processor type applies one processor list at random from a li
 {
   "processor_type": "lithostitched:apply_random",
   "mode": "per_block",
-  "modifiers": [
+  "processor_lists": [
     {
       "weight": 3,
       "data": "example:some_other_processor_a"
