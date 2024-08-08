@@ -133,6 +133,7 @@ Checks if the current position is in certain biome(s).
 
 Checks if the result of a density function at the current position falls between certain values.
 
+- `density_function`: The density function to check.
 - `min_inclusive`: The minimum allowed density. If omitted, there is no minimum.
 - `max_inclusive`: The maximum allowed density. If omitted, there is no maximum.
 
