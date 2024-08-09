@@ -120,8 +120,8 @@ Offsets the block position where the condition is checked.
 
 Checks if the current position is within a certain range.
 
-- `min_inclusive`: The minimum allowed height. Defaults to the bottom of the world.
-- `max_inclusive`: The maximum allowed height. Defaults to the top of the world.
+- `min_inclusive`: The minimum allowed height as a vertical anchor. Defaults to the bottom of the world.
+- `max_inclusive`: The maximum allowed height as a vertical anchor. Defaults to the top of the world.
 
 ### `in_biome`
 
