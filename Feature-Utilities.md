@@ -31,6 +31,7 @@ The `dungeon` feature type is a more configurable version of the `minecraft:mons
     "min_openings": 0,
     "max_openings": 8,
     "radius": {
+      "type": "minecraft:uniform",
       "min_inclusive": 2,
       "max_inclusive": 4
     },
