@@ -177,7 +177,7 @@ The `replace_effects` modifier replaces the effects setting of biome entries.
 ```
 
 - `biomes`: Either a biome, a list of biomes, or a biome tag that defines what biomes the modifier should replace the special effects of.
-- `effects`: The special effects settings to use for the listed biomes. Contains many fields, see the worldgen docs page on [biomes](https://www.worldgen.dev/docs/biomes/introduction/) for a description of each field.
+- `effects`: The special effects settings to use for the listed biomes. Contains many fields, see the Minecraft wiki's page on [biome format](https://minecraft.wiki/w/Biome_definition) for a description of each field.
 
 ### `add_structure_set_entries`
 
