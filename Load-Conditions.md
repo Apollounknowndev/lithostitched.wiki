@@ -12,7 +12,7 @@ Let's say you wanted to add a `rock` feature to Terralith's Forested Highlands b
 
 The game will throw an error when loading the pack if Terralith isn't installed because it can't find the `terralith:forested_highlands` biome. Using load conditions, we can tell the game to simply not load the modifier file if Terralith isn't installed.
 
-Neoforge has a [documentation page](https://docs.neoforged.net/docs/resources/server/conditional/) on their format, and Fabric has [javadocs](https://maven.fabricmc.net/docs/fabric-api-0.100.1+1.21/net/fabricmc/fabric/api/resource/conditions/v1/package-summary.html) on their format. If you're building a datapack/mod for both Fabric and Forge, the modifier above can be modified to this to fix it:
+Neoforge has a [documentation page](https://docs.neoforged.net/docs/resources/server/conditions) on their format, and Fabric has [javadocs](https://maven.fabricmc.net/docs/fabric-api-0.100.1+1.21/net/fabricmc/fabric/api/resource/conditions/v1/package-summary.html) on their format. If you're building a datapack/mod for both Fabric and Forge, the modifier above can be modified to this to fix it:
 ```json
 {
   "fabric:load_conditions": {
