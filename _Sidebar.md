@@ -1,8 +1,8 @@
 ## Worldgen Modifiers
 
-- [Intro to Worldgen Modifiers](Intro-To-Worldgen-Modifiers)
-- [Worldgen Modifiers](Worldgen-Modifiers)
-- [Worldgen Modifier Load Conditions](Worldgen-Modifier-Load-Conditions)
+- [Introduction](Intro-To-Worldgen-Modifiers)
+- [Worldgen Modifier Types](Worldgen-Modifiers)
+- [Conditionally-Loaded Modifiers](Worldgen-Modifier-Load-Conditions)
 
 ## Features
 
