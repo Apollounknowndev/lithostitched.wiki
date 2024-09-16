@@ -194,6 +194,40 @@ The `add_template_pool_elements` modifier adds template pool elements to a templ
 - `template_pool`: The template pool the elements should be added to.
 - `elements`: A list of template pool elements, with the same format as the `elements` field in template pool files.
 
+### `add_processor_list_processors`
+
+The `add_processor_list_processors` modifier adds structure processors to a processor list.
+
+```json
+{
+  "type": "lithostitched:add_processor_list_processors",
+  "processor_list": "minecraft:farm_plains",
+  "processors": [
+    {
+      "processor_type": "minecraft:rule",
+      "rules": [
+        {
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "input_predicate": {
+            "predicate_type": "lithostitched:matching_blocks",
+            "blocks": "minecraft:wheat",
+            "chance": 0.5
+          },
+          "output_state": {
+            "Name": "example:custom_crop"
+          }
+        }
+      ]
+    }
+  ]
+}
+```
+
+- `processor_list`: The processor list the processors should be added to.
+- `processors`: A list of structure processors to be added to the list.
+
 ### `set_pool_aliases`
 
 **Only in 1.21 and above!**
