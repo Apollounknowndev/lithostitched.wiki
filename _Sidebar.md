@@ -1,5 +1,3 @@
-- [Home]()
-
 ## Worldgen Modifiers
 
 - [Introduction](Intro-To-Worldgen-Modifiers)
