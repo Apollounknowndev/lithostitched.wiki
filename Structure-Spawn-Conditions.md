@@ -1,5 +1,3 @@
-> All json here can be generated using the Lithostitched [structure generator](https://lithostitched.vercel.app/worldgen/structure/)!
-
 Structures can be given more refined spawning conditions with the `lithostitched:delegating` structure type. Below is the list of available structure conditions.
 
 ### `true`
