@@ -1,3 +1,7 @@
+# Lithostitched
+
+- [How to Use](How-to-Use)
+
 ## Worldgen Modifiers
 
 - [Introduction](Intro-To-Worldgen-Modifiers)
