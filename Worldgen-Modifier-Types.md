@@ -1,3 +1,29 @@
+## Default Modifier Types
+
+### Biomes
+- [Add biome spawns](#add_biome_spawns)
+- [Remove biome spawns](#remove_biome_spawns)
+- [Replace climate](#replace_climate)
+- [Replace effects](#replace_effects)
+
+### Features
+- [Add features](#add_features)
+- [Remove features](#remove_features)
+- [Redirect feature](#redirect_feature)
+
+### Structures
+- [Add structure set entries](#add_structure_set_entries)
+- [Remove structures from set](#remove_structures_from_structure_set)
+- [Add template pool elements](#add_template_pool_elements)
+- [Add processor list processors](#add_processor_list_processors)
+- [Set pool aliases](#set_pool_aliases)
+
+### Misc
+- [Add surface rule](#add_surface_rule)
+- [Nothing](#no_op)
+
+---
+
 ### `add_features`
 
 The `add_features` modifier adds placed features entries to biome entries in a given generation step.
