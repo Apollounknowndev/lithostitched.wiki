@@ -1,3 +1,5 @@
+> All json here can be generated using the Lithostitched [configured feature generator](https://lithostitched.vercel.app/worldgen/feature/)!
+
 ## New Features
 
 There is one configured feature type that isn't an extension of a vanilla feature.
