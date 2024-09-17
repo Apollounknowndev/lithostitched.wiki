@@ -6,6 +6,7 @@ Mod Changes
 - Added processor list injection with the `add_processor_list_processors` worldgen modifier type.
 - Added the ability to place structure nbt files as features with the `structure_template` feature type.
 - Added the `matching_blocks` rule test type, making functionality such as random tag matches possible.
+- Added an optional `heightmap` field to the `height_filter` structure condition.
 - Removed the `apply_with_chance` pool alias type.
 
 Non-Mod Changes
