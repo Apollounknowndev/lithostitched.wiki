@@ -1,3 +1,5 @@
+> All json here can be generated using the Lithostitched [worldgen modifier generator](https://lithostitched.vercel.app/lithostitched/worldgen-modifier/)!
+
 ## Default Modifier Types
 
 ### Biomes
