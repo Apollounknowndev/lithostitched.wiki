@@ -1,0 +1,1 @@
+All json here can be generated using the [Lithostitched generator website](https://lithostitched.vercel.app/worldgen/structure/)!
