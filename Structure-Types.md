@@ -1,5 +1,3 @@
-> All json here can be generated using the Lithostitched [structure generator](https://lithostitched.vercel.app/worldgen/structure/)!
-
 ### `jigsaw`
 
 Lithostitched introduces an alternative jigsaw structure type. It's more optimized than vanilla, specifically when the `weight` values for elements in a template pool are high. In vanilla each element can get tested up to `weight` times to see if it can be placed, while the Lithostitched implementation will only run the test once.
