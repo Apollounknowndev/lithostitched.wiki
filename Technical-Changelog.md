@@ -1,3 +1,9 @@
+## 1.3.1a
+
+Mod Changes
+
+- Added a `dimension` field to the `wrap_noise_router` modifier type, being an id for a dimension. The dimension referenced doesn't have to exist.
+
 ## 1.3.1
 
 Mod Changes
