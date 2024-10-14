@@ -1,3 +1,13 @@
+## 1.3.1b (1.20.1 only)
+
+Mod Changes
+
+- Fixed the `delegating` structure type not working.
+
+Non-Mod Changes
+
+- Updated the Lithostitched generator site to enforce inlining a delegate structure in the `delegating` structure type, as references weren't allowed.
+
 ## 1.3.1a
 
 Mod Changes
