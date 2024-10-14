@@ -52,5 +52,5 @@ Lithostitched introduces a system for more refined spawning conditions for struc
 }
 ```
 
-- `delegate`: The delegate structure. Can either be an inlined structure or a reference to a structure json file.
+- `delegate`: The delegate structure. Has to be an inlined structure.
 - `spawn_condition`: The spawn condition for the structure. See the structure conditions page for details.
