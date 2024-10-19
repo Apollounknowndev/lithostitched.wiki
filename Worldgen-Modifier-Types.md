@@ -18,6 +18,10 @@
 - [Add processor list processors](#add_processor_list_processors)
 - [Set pool aliases](#set_pool_aliases)
 
+### Density Functions
+- [Wrap density function](#wrap_density_function)
+- [Wrap noise router](#wrap_noise_router)
+
 ### Misc
 - [Add surface rule](#add_surface_rule)
 - [Nothing](#no_op)
@@ -327,6 +331,52 @@ The `redirect_feature` modifier redirects the configured feature a placed featur
 
 - `placed_feature`: The placed feature which should have its feature redirected.
 - `redirect_to`: The configured feature that the placed feature should direct to.
+
+### `wrap_density_function`
+
+The `wrap_density_function` modifier allows to wrap around or replace a density function.
+
+```json
+{
+  "type": "lithostitched:wrap_density_function",
+  "priority": 1000,
+  "target_function": "minecraft:overworld/ridges",
+  "wrapper_function": {
+    "type": "minecraft:mul",
+    "argument1": 2,
+    "argument2": {
+      "type": "lithostitched:wrapped_marker"
+    }
+  }
+}
+```
+
+- `priority`: The priority the modifier takes in wrapping. These modifiers are applied in ascending priority order (low -> high values). Defaults to 1000.
+- `target_function`: The density function reference to wrap.
+- `wrapper_function`: The density function to wrap around the target.
+
+### `wrap_noise_router`
+
+The `wrap_noise_router` modifier allows to wrap around or replace a noise router entry.
+
+```json
+{
+  "type": "lithostitched:wrap_noise_router",
+  "priority": 1000,
+  "target": "temperature",
+  "wrapper_function": {
+    "type": "minecraft:mul",
+    "argument1": 2,
+    "argument2": {
+      "type": "lithostitched:wrapped_marker"
+    }
+  }
+}
+```
+
+- `priority`: The priority the modifier takes in wrapping. These modifiers are applied in ascending priority order (low -> high values). Defaults to 1000.
+- `target_function`: The noise router field to wrap.
+- `wrapper_function`: The density function to wrap around the target.
 
 ### `no_op`
 
