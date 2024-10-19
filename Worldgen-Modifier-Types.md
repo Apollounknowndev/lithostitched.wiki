@@ -334,7 +334,7 @@ The `redirect_feature` modifier redirects the configured feature a placed featur
 
 ### `wrap_density_function`
 
-The `wrap_density_function` modifier allows to wrap around or replace a density function.
+The `wrap_density_function` modifier allows wrapping around or replacing a density function.
 
 ```json
 {
@@ -357,7 +357,7 @@ The `wrap_density_function` modifier allows to wrap around or replace a density 
 
 ### `wrap_noise_router`
 
-The `wrap_noise_router` modifier allows to wrap around or replace a noise router entry.
+The `wrap_noise_router` modifier allows wrapping around or replacing a noise router entry.
 
 ```json
 {
