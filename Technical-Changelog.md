@@ -22,7 +22,7 @@ Mod Changes
   - Both have a `priority` field, being an int representing the priority the modifier takes in wrapping around density functions/noise router entries. These modifiers are applied in ascending priority order (low -> high values). Defaults to 1000.
   - Both have a `wrapper_function` field, being a density function to wrap around the target.
   - `wrap_density_function` has a `target_function` field, being a density function reference to wrap.
-  - `wrap_density_function` has a `target` field, being a noise router field to wrap.
+  - `wrap_noise_router` has a `target` field, being a noise router field to wrap.
 - Added two density function types for use in the previously mentioned modifier types: `wrapped_marker` and `original_marker`. Both can only be used in density functions referenced by the density function injection modifiers and will crash the game if attempted to be computed regularly.
   - `wrapped_marker` is a marker for the current wrapped density function. For example, the following worldgen modifier will multiply temperature by 2:
 ```json
