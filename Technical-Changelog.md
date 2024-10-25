@@ -1,3 +1,9 @@
+## 1.3.3 (1.20.1 only)
+
+Mod Changes
+
+- Fixed modifier predicates. If a modifier predicate doesn't pass, the entire modifier won't be registered.
+
 ## 1.3.1b (1.20.1 only)
 
 Mod Changes
