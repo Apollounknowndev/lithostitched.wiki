@@ -3,6 +3,7 @@
 Mod Changes
 
 - Fixed modifier predicates. If a modifier predicate doesn't pass, the entire modifier won't be registered.
+- Massive internal refactoring to `Modifier` to align it with the 1.21 version.
 
 ## 1.3.1b (1.20.1 only)
 
