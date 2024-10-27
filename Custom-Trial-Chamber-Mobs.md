@@ -83,7 +83,7 @@ Change the `location` field to be the location of your structure nbt file. In th
 
 ## 3/3 - Lithostitched
 
-Finally, we'll use the Lithostitched mod to add the your newly created template pool(s) to the list of template pools that the Trial Chambers roll for the spawners. Lithostitched adds template pool tags to handle this functionality.
+Finally, we'll use the Lithostitched mod to add your newly created template pool(s) to the list of template pools that the Trial Chambers roll for the spawners. Lithostitched adds template pool tags to handle this functionality.
 
 Create a json file in the `data/lithostitched/tags/worldgen/template_pool/trial_spawner` folder. Depending on the mob category, name your file the following:
 
