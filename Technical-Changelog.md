@@ -2,7 +2,11 @@
 
 Mod Changes
 
-- Added the ability to customize shipwreck wood types using a processor list tag. A tutorial is coming soon:tm:.
+- Added the ability to customize shipwreck wood types using a processor list tag.
+
+Non-Mod Changes
+
+- Updated the wiki with a new Guides section for guides on features like custom shipwreck palettes and custom trial chambers mobs.
 
 ## 1.3.3 (1.20.1 only)
 
