@@ -55,6 +55,6 @@ Create a json file in the `data/lithostitched/tags/worldgen/processor_list` fold
 }
 ```
 
-Change the placeholder value to the id of your processor list file. In the example datapack, since the processor list file is at example/worldgen/processor_list/dark_oak_and_mangrove.json, the location in the template pool file is "example:dark_oak_and_mangrove".
+Change the placeholder value to the id of your processor list file. In the example datapack, since the processor list file is at `example/worldgen/processor_list/dark_oak_and_mangrove.json`, the location of the processor list file is `"example:dark_oak_and_mangrove"`.
 
 If you've done everything correctly, you're done! Open a new world and teleport to/spawn in a few shipwrecks and you should see your custom wood type palette in the mix. If you don't see it, double check each step in the guide and reference the [example datapack](https://github.com/Apollounknowndev/lithostitched/blob/guides/shipwreck_wood_types/template_datapack) to see if you made a mistake somewhere.
