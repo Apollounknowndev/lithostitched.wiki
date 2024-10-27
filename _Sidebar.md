@@ -25,7 +25,7 @@
 - [Rule Test Types](Rule-Test-Types)
 - [Block Entity Modifier Types](Block-Entity-Modifier-Types)
 
-## Misc. Guides
+## Guides
 
 - [Custom Trial Chambers Mobs](Custom-Trial-Chamber-Mobs)
 - [Custom Shipwreck Wood Types](Custom-Shipwreck-Wood-Types)
