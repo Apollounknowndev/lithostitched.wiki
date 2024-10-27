@@ -27,4 +27,5 @@
 
 ## Misc. Guides
 
-- [Custom Trial Chambers mobs](Custom-Trial-Chamber-Mobs)
+- [Custom Trial Chambers Mobs](Custom-Trial-Chamber-Mobs)
+- [Custom Shipwreck Wood Types](Custom-Shipwreck-Wood-Types)
