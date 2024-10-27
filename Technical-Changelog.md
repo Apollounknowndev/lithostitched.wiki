@@ -1,3 +1,9 @@
+## 1.3.4
+
+Mod Changes
+
+- Added the ability to customize shipwreck wood types using a processor list tag. A tutorial is coming soon:tm:.
+
 ## 1.3.3 (1.20.1 only)
 
 Mod Changes
