@@ -27,4 +27,4 @@
 
 ## Misc. Guides
 
-- [Custom Trial Chambers mobs](Custom-Trial-Chamber-mobs)
+- [Custom Trial Chambers mobs](Custom-Trial-Chamber-Mobs)
