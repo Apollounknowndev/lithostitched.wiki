@@ -24,3 +24,7 @@
 - [Processor Types](Processor-Types)
 - [Rule Test Types](Rule-Test-Types)
 - [Block Entity Modifier Types](Block-Entity-Modifier-Types)
+
+## Misc. Guides
+
+- [Custom Trial Chambers mobs](Custom-Trial-Chamber-mobs)
