@@ -103,6 +103,6 @@ Open the file in a text editor and paste this in:
 
 Change the placeholder value to the id of your template pool file. In the example datapack, since the template pool file is at `example/worldgen/template_pool/ranged/blaze.json`, the location in the template pool file is `"example:ranged/blaze"`.
 
-If you've done everything correctly, you're done! Open a new world and teleport to/spawn in a few Trial Chambers and you should see your custom spawner in the mix. If you don't see it, double check each step in the guide and reference the example datapack to see if you made a mistake somewhere.
+If you've done everything correctly, you're done! Open a new world and teleport to/spawn in a few Trial Chambers and you should see your custom spawner in the mix. If you don't see it, double check each step in the guide and reference the [example datapack](https://github.com/Apollounknowndev/lithostitched/blob/guides/trial_spawner_mobs/template_datapack) to see if you made a mistake somewhere.
 
 ![](https://github.com/Apollounknowndev/lithostitched/blob/guides/trial_spawner_mobs/images/outro_like_and_subscribe.png)
