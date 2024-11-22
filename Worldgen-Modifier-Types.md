@@ -1,5 +1,3 @@
-## Default Modifier Types
-
 ### Biomes
 - [Add biome spawns](#add_biome_spawns)
 - [Remove biome spawns](#remove_biome_spawns)
