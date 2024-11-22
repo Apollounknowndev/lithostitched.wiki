@@ -13,6 +13,7 @@
 
 - [Configured Feature Types](Configured-Feature-Types)
 - [Block Predicate Types](Block-Predicate-Types)
+- [Block State Provider Types](Block-State-Provider-Types)
 
 ## Structures
 
