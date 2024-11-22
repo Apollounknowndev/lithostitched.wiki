@@ -1,4 +1,6 @@
-The two new template pool element types Lithostitched adds can only be used in structures with the `lithostitched:jigsaw` structure type!
+> **NEW**
+>
+> As of v1.3.5, both vanilla and Lithostitched jigsaw structures support guaranteed and limited elements!
 
 ### `limited`
 
