@@ -24,7 +24,7 @@
 ### Processor Lists
 
 - [Processor Types](Processor-Types)
-- [Rule Test Types](Rule-Test-Types)
+- [Processor Conditions](Processor-Conditions)
 - [Block Entity Modifier Types](Block-Entity-Modifier-Types)
 
 ## Guides
