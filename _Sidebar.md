@@ -12,6 +12,7 @@
 ## Features
 
 - [Configured Feature Types](Configured-Feature-Types)
+- [Block Predicate Types](Block-Predicate-Types)
 
 ## Structures
 
