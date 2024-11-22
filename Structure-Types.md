@@ -36,7 +36,7 @@ It's very similar to the vanilla jigsaw structure, with the only notable change 
 
 ### Delegating
 
-The `lithostitched:delegating` structure type only lets a structure be placed if the [spawn condition](Structure-Spawn-Conditions) passes.
+The `delegating` structure type only lets a structure be placed if the [spawn condition](Structure-Spawn-Conditions) passes.
 
 ```json
 {
