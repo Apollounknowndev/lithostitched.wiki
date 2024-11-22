@@ -78,19 +78,18 @@ Checks if the current position is within a certain range.
 ```json
 {
   "type": "lithostitched:height_filter",
+  "range_type": "absolute"
   "heightmap": "WORLD_SURFACE_WG",
-  "min_inclusive": {
-    "absolute": 90
-  },
-  "max_inclusive": {
-    "absolute": 160
-  }
+  "permitted_range": [90,160]
 }
 ```
 
+- `range_type`: The range type to use. Can be either `absolute` or `heightmap_relative`
+  - If the range type is `absolute` and a heightmap isn't given, `permitted_range` will check if the current y-pos is within it.
+  - If the range type is `absolute` and a heightmap *is* given, `permitted_range` will check if the heightmap at the current x/z-pos is within it.
+  - If the range type is `heightmap_relative`, `permitted_range` will check if the current position's offset from the heightmap is within it.
 - `heightmap`: The heightmap to check at the given position. If not defined, the current position being checked is used.
-- `min_inclusive`: The minimum allowed height as a vertical anchor. Defaults to the bottom of the world.
-- `max_inclusive`: The maximum allowed height as a vertical anchor. Defaults to the top of the world.
+- `permitted_range`: An int range (`64`, `[64,96]`, `{"min_inclusive":64,"max_inclusive":96}`) to check.
 
 ### `in_biome`
 
