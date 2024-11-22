@@ -1,6 +1,76 @@
-## New Features
+### New Features
+- [Composite](#composite)
+- [Select](#select)
+- [Structure Template](#structure_template)
 
-There is one configured feature type that isn't an extension of a vanilla feature.
+### Expanded Vanilla Features
+- [Dungeon](#dungeon)
+- [Large Dripstone](#large_dripstone)
+- [Ore](#ore)
+- [Vines](#vines)
+- [Weighted Selector](#weighted_selector)
+- [Well](#well)
+
+---
+
+### `composite`
+
+The `composite` feature type allows stacking multiple placed feature in one location.
+
+```json
+{
+  "type": "lithostitched:composite",
+  "config": {
+    "features": [
+      "example:cherry_tree",
+      "example:pink_petals"
+    ],
+    "placement_type": "cancel_on_failure"
+  }
+}
+```
+
+- `features`: A list of placed features or a tag of placed features to place in order.
+- `placement_type`: The placement type to use. Defaults to `never_cancel`. Available options:
+  - `never_cancel`: All features will attempt to place.
+  - `cancel_on_failure`: If a feature fails to place, subsequent features will not be placed.
+  - `cancel_on_success`: If a feature succeeds to place, subsequent features will not be placed.
+
+---
+
+### `select`
+
+The `select` feature type chooses a feature to place from a list based on block predicates.
+
+```json
+{
+  "type": "lithostitched:select",
+  "config": {
+    "features": [
+      {
+        "predicate": {
+          "type": "minecraft:matching_blocks",
+          "blocks": "minecraft:sand"
+        },
+        "feature": "example:dead_tree"
+      },
+      {
+        "predicate": {
+          "type": "minecraft:matching_blocks",
+          "blocks": "minecraft:grass_block"
+        },
+        "feature": "example:tree"
+      }
+    ]
+  }
+}
+```
+
+- `features`: A list of block predicates and their corresponding placed features. Each object has two fields:
+  - `predicate`: A block predicate to test for.
+  - `feature`: The placed feature to place if the block predicate passes.
+
+---
 
 ### `structure_template`
 
@@ -25,17 +95,7 @@ The `structure_template` feature type allows you to place a structure `.nbt` fil
 - `liquid_settings`: The liquid settings for the template. Either `ignore_waterlogging` or `apply_waterlogging`. Defaults to `apply_waterlogging`.
 - `start_jigsaw_name`: If set, the jigsaw block in the structure with this name will be where the template is placed relative to.
 
-## Extended Vanilla Features
-
-There are two configured feature types that serve as extensions of vanilla features. All fields in both feature types are optional, and if unset will be their vanilla equivalents. This means you can have a configured feature like this which is the vanilla dungeon with a maximum of 3 chests instead of 2:
-```json
-{
-  "type": "lithostitched:dungeon",
-  "config": {
-    "max_chests": 3
-  }
-}
-```
+---
 
 ### `dungeon`
 
@@ -90,6 +150,134 @@ The `dungeon` feature type is a more configurable version of the `minecraft:mons
 - `wall_provider`: The block state provider for the walls of the dungeon. Defaults to just cobblestone.
 - `dungeon_invalid_blocks`: The block tag for the blocks that the dungeon cannot override. Defaults to `#minecraft:features_cannot_replace`.
 - `loot_table`: The loot table for the chests to use. Defaults to `minecraft:chests/simple_dungeon`.
+
+---
+
+### `large_dripstone`
+
+The `large_dripstone` feature type is a more configurable version of the `minecraft:large_dripstone` feature type.
+
+```json
+{
+  "type": "lithostitched:large_dripstone",
+  "config": {
+    "state_provider": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "minecraft:packed_ice"
+      }
+    },
+    "replaceable_blocks": "#minecraft:dripstone_replaceable_blocks",
+    "floor_to_ceiling_search_range": 30,
+    ...
+  }
+}
+```
+
+- `state_provider`: The block state provider to use.
+- `replaceable_blocks`: The blocks that can be replaced by the blocks in the `state_provider`.
+
+All other fields are identical to vanilla's. See details [here](https://minecraft.wiki/w/Dripstone_(feature)#Config).
+
+---
+
+### `ore`
+
+The `ore` feature type is a more flexible version of the `minecraft:ore` feature type.
+
+```json
+{
+  "type": "lithostitched:ore",
+  "config": {
+    "size": 100,
+    "targets": [
+      {
+        "predicate": {
+          "type": "minecraft:matching_blocks",
+          "blocks": "minecraft:granite"
+        },
+        "state_provider": {
+          "type": "minecraft:simple_state_provider",
+          "state": {
+            "Name": "example:granite_copper_ore"
+          }
+        }
+      }
+    ]
+  }
+}
+```
+
+- `size`: The size of the ore blob. Doesn't directly translate into number of blocks placed. Integer between 1 and 128.
+- `targets`: A list of predicates and their corresponding state providers.
+  - `predicate`: The block predicate to check against. Using predicates, you can do thinks like only placing an ore if it is exposed to air and vice versa.
+  - `state_provider`: The block state provider to use if the predicate passes.
+
+---
+
+### `vines`
+
+The `vines` feature type is an expanded version of the `minecraft:vines` feature type.
+
+```json
+{
+  "type": "lithostitched:vines",
+  "config": {
+    "state": [
+      {
+        "data": "minecraft:vine",
+        "weight": 1
+      },
+      {
+        "data": "example:flowering_vine",
+        "weight": 1
+      }
+    ],
+    "can_place_on": "#minecraft:logs",
+    "max_length": {
+      "type": "minecraft:uniform",
+      "min_inclusive": 2,
+      "max_inclusive": 3
+    }
+  }
+}
+```
+
+- `state`: Either a single block or a weighted list of blocks to use. **All blocks here MUST be vine blocks!** Defaults to the vanilla vine block.
+- `can_place_on`: A block, list of blocks, or block tag for the blocks the vines can start growing from. If empty, any blocks are allowed.
+- `max_length`: An int provider for the length the vines will grow. Defaults to a constant of one.
+
+---
+
+### `weighted_selector`
+
+The `weighted_selector` feature type is a more convenient version of the `random_selector` feature type.
+
+```json
+{
+  "type": "lithostitched:weighted_selector",
+  "config": {
+    "features": [
+      {
+        "data": "minecraft:birch_bees_0002",
+        "weight": 2
+      },
+      {
+        "data": "minecraft:fancy_oak_bees_0002",
+        "weight": 1
+      },
+      {
+        "data": "minecraft:oak_bees_0002",
+        "weight": 7
+      }
+    ]
+  }
+}
+```
+
+- `features`: A weighted list of placed features.
+
+---
 
 ### `well`
 
