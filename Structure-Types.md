@@ -1,8 +1,10 @@
 ### `jigsaw`
 
-Lithostitched introduces an alternative jigsaw structure type. It's more optimized than vanilla, specifically when the `weight` values for elements in a template pool are high. In vanilla each element can get tested up to `weight` times to see if it can be placed, while the Lithostitched implementation will only run the test once.
+> **NEW**
+>
+> As of v1.3.5, vanilla's jigsaw structure uses Lithostitched's optimized system. The custom jigsaw version will remain for possible future additions.
 
-Here's an example structure format that uses it:
+The `jigsaw` structure type is a slightly more configurable version of vanilla's `minecraft:jigsaw` structure type.
 
 ```json
 {
@@ -30,9 +32,11 @@ Here's an example structure format that uses it:
 
 It's very similar to the vanilla jigsaw structure, with the only notable change being that the `size` field is an integer provider. You can still put in values directly such as `"size": 7`, but you can also put in different integer providers to have varying max depths per structure.
 
+---
+
 ### Delegating
 
-Lithostitched introduces a system for more refined spawning conditions for structures. To use these, you'll need to use the `lithostitched:delegating` structure type.
+The `lithostitched:delegating` structure type only lets a structure be placed if the [spawn condition](Structure-Spawn-Conditions) passes.
 
 ```json
 {
