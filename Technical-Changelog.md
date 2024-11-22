@@ -1,3 +1,72 @@
+## 1.3.5
+
+Mod Changes
+
+Lots of new features and changes this release!
+
+**New Features**
+
+Because there is so many new features, the changelog won't include format details. Please see the respective wiki pages for details.
+
+- Configured Feature Types
+  - Added `composite` for stacking multiple placed features in the same place.
+  - Added `select` for selecting a placed feature to place based on a block predicate.
+  - Added `weighted_selector` as a more convenient version of vanilla's `random_selector`.
+  - Added `large_dripstone` as a more configurable version of vanilla's `large_dripstone`.
+  - Added `ore` as a more configurable version of vanilla's `ore`.
+  - Added `vines` as a more configurable version of vanilla's `vines`.
+
+
+- Block Predicate Types
+  - Added `multiple_of` for checking if a certain number or range of numbers of block predicates pass.
+  - Added `random_chance` to pass a certain percentage of the time
+
+
+- Block State Provider Types
+  - Added `random_block` for placing a random block from a block set (block, list of blocks, `#`-prefixed tag of blocks)
+  - Added `weighted` as a version of vanilla's `weighted_state_provider` with entries being state providers rather than block states.
+
+
+- Structure Condition Types
+  - Added `multiple_of` for checking if a certain number or range of numbers of structure conditions pass.
+
+
+- Structure Processor Types
+  - Added `condition` as a more powerful, configurable and readable version of several vanilla processors. 
+    - The `condition` processors checks *processor conditions* and if they pass, a processor will run. See the [processor condition] page for details.
+  - Added `discard_input`, which discards the structure template's block and uses the one in the world already. Built for use with the `condition` processor.
+  - Added `set_block`, which sets the block to a new block. Built for use with the `condition` processor.
+
+
+- Worldgen Modifier Types
+  - Replaced `redirect_feature` with `stack_feature`, which lets you stack multiple features onto an existing configured feature.
+  - Added `set_pool_element_processors` for setting structure processors onto template pool entries directly.
+  - Added `set_structure_spawn_condition` for setting/adding a spawn condition onto an existing structure.
+
+**Changes**
+
+- The vanilla jigsaw structure type now uses Lithostitched's jigsaw structure system.
+  - This means **all** vanilla jigsaw structures and the vast majority of modded ones will support guaranteed/limited pool elements and generate faster.
+  - The optimizations come at the loss of some seed parity, jigsaw structure layouts without Lithostitched will be different from with it. (The location of structures is unaffected.)
+    - Disable `breaks_seed_parity` in the config to maintain seed parity.
+
+
+- Modified the `height_filter` structure condition.
+  - Added a `range_type` field which can be `absolute` (old behavior) or `heightmap_relative`.
+  - Replaced `min_inclusive` and `max_inclusive` with `permitted_range`, which is an int range (`64`, `[64,96]`, `{"min_inclusive":64,"max_inclusive":96}`).
+
+
+- Removed the `matching_blocks` rule test. Use the `condition` processor as a replacement.
+
+**Fixes**
+
+- Fixed an issue with density function wrapping that would cause some world's worldgen to break down if closed and reopened multiple times.
+- Fixed `lithostitched:jigsaw` structure generation being fully random rather than seed-based random.
+- Fixed the `reference` processor not being able to modify blocks multiple times.
+- Fixed `set_pool_aliases` modifiers not working consistently on Trial Chambers.
+
+---
+
 ## 1.3.4
 
 Mod Changes
@@ -8,12 +77,16 @@ Non-Mod Changes
 
 - Updated the wiki with a new Guides section for guides on features like custom shipwreck palettes and custom trial chambers mobs.
 
+---
+
 ## 1.3.3 (1.20.1 only)
 
 Mod Changes
 
 - Fixed modifier predicates. If a modifier predicate doesn't pass, the entire modifier won't be registered.
 - Massive internal refactoring to `Modifier` to align it with the 1.21 version.
+
+---
 
 ## 1.3.1b (1.20.1 only)
 
@@ -25,11 +98,15 @@ Non-Mod Changes
 
 - Updated the Lithostitched generator site to enforce inlining a delegate structure in the `delegating` structure type, as references weren't allowed.
 
+---
+
 ## 1.3.1a
 
 Mod Changes
 
 - Added a `dimension` field to the `wrap_noise_router` modifier type, being an id for a dimension. The dimension referenced doesn't have to exist.
+
+---
 
 ## 1.3.1
 
@@ -61,6 +138,8 @@ Mod Changes
 Non-Mod Changes
 
 - Updated the Lithostitched generator site with new worldgen modifier and density function types, adding a density function generator as well.
+
+---
 
 ## 1.3.0
 
