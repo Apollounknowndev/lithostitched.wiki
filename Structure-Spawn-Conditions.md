@@ -4,6 +4,8 @@ Structures can be given more refined spawning conditions with the `lithostitched
 
 Always passes. No further fields.
 
+---
+
 ### `all_of`
 
 Checks a list of structure conditions. If all pass, this passes.
@@ -20,6 +22,8 @@ Checks a list of structure conditions. If all pass, this passes.
 ```
 
 - `conditions`: The list of conditions to check.
+
+---
 
 ### `any_of`
 
@@ -39,6 +43,38 @@ Checks a list of structure conditions. If any pass, this passes.
 
 - `conditions`: The list of conditions to check.
 
+---
+
+### `multiple_of`
+
+Checks a list of structure conditions. If the number of predicates in the `allowed_count` pass, this predicate passes.
+
+```json
+{
+  "type": "lithostitched:multiple_of",
+  "predicates": [
+    {
+      "type": "lithostitched:true"
+    },
+    {
+      "type": "lithostitched:true"
+    },
+    {
+      "type": "lithostitched:not",
+      "predicate": {
+        "type": "lithostitched:true"
+      }
+    }
+  ],
+  "allowed_count": [1, 2]
+}
+```
+
+- `predicates`: A list of structure conditions.
+- `allowed_count`: An integer range (64, [64,96], {"min_inclusive":64,"max_inclusive":96}).
+
+---
+
 ### `not`
 
 Inverts the supplied condition. If the condition fails, this passes.
@@ -53,6 +89,8 @@ Inverts the supplied condition. If the condition fails, this passes.
 ```
 
 - `condition`: The structure conditions to invert.
+
+---
 
 ### `offset`
 
@@ -70,6 +108,8 @@ Offsets the block position where the condition is checked.
 
 - `condition`: The structure conditions to check.
 - `offset`: The block pos for the offset, as a list of 3 integers.
+
+---
 
 ### `height_filter`
 
@@ -91,6 +131,8 @@ Checks if the current position is within a certain range.
 - `heightmap`: The heightmap to check at the given position. If not defined, the current position being checked is used.
 - `permitted_range`: An int range (`64`, `[64,96]`, `{"min_inclusive":64,"max_inclusive":96}`) to check.
 
+---
+
 ### `in_biome`
 
 Checks if the current position is in certain biome(s).
@@ -103,6 +145,8 @@ Checks if the current position is in certain biome(s).
 ```
 
 - `biomes`: A biome, list of biomes, or biome tag to check.
+
+---
 
 ### `sample_density`
 
