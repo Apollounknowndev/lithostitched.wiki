@@ -1,3 +1,21 @@
+## 1.3.7
+
+### Mod Changes
+
+**Changes**
+
+- Added the `min_depth` field to the `limited` pool element type.
+- Made the `match_type` field in the `matching_blocks` processor condition default to `input`.
+- Structures using the `lithostitched:jigsaw` structure type use the chained template pool fallback system even if `breaks_seed_parity` is disabled.
+
+**Fixes**
+
+- Fixed the `min_depth` field in `guaranteed` pool elements not working.
+- Fixed the `block_entity_modifier` in `set_block` processor not working correctly in some cases.
+- Fixed 1.20 modifier predicates not working.
+
+---
+
 ## 1.3.5
 
 ### Mod Changes
