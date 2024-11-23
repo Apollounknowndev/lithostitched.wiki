@@ -45,7 +45,7 @@ Versatile processor that can replicate the functionality of most other processor
 }
 ```
 
-- `random_mode`: Settings for the randomness.
+- `random_mode`: Settings for the randomness. Defaults to a mode of `per_block` and an id of `lithostitched:default`.
   - `mode`: The random mode to use. Either `per_block` or `per_piece`.
   - `name`: A resource location to use for further randomness. Can be any id, but keep it unique from other processors in the file to prevent issues.
 - `if_true`: One or more [processor conditions](Processor-Conditions) to check.
