@@ -21,6 +21,7 @@ The `limited` pool element type limits the amount of times a given pool element 
 
 - `delegate`: The pool element that will actually be placed in the world. It cannot be another custom Lithostitched pool element type.
 - `limit`: The maximum number of times the element can generate in each instance of a structure. The piece can generate less times than the `limit`, but it won't go over it.
+- `min_depth`: The minimum depth in the structure that the element can be placed in. This can be used to ensure that a guaranteed piece doesn't generate too close to the starting piece. Defaults to 0.
 
 ### `guaranteed`
 
@@ -43,4 +44,4 @@ The `guaranteed` pool element type forces a certain number of a pool elements to
 
 - `delegate`: The pool element that will actually be placed in the world. It cannot be another custom Lithostitched pool element type.
 - `count`: The number of times the element will generate in each instance of a structure. 
-- `min_depth`: The minimum depth in the structure that the element can be placed in. This can be used to ensure that a guaranteed piece doesn't generate too close to the starting piece.
+- `min_depth`: The minimum depth in the structure that the element can be placed in. This can be used to ensure that a guaranteed piece doesn't generate too close to the starting piece. Defaults to 0.
