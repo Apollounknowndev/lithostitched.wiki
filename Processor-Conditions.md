@@ -58,7 +58,7 @@ Checks if the current blocks either in the template or in the world match given 
 
 - `blocks`: A block, list of blocks, or tag of blocks to check against.
 - `properties`: An optional list of block properties to check. Defaults to not checking any states.
-- `match_type`: The type of matching to do. `input` checks against the block in the structure template, `location` checks against the block in the world getting replaced.
+- `match_type`: The type of matching to do. `input` checks against the block in the structure template, `location` checks against the block in the world getting replaced. Defaults to `input`.
 
 ---
 
