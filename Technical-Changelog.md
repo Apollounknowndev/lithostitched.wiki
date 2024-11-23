@@ -1,3 +1,20 @@
+## 1.3.8
+
+### Mod Changes
+
+**New Features**
+
+- Added `schedule_tick` processor, which will schedule block and fluid ticking.
+
+**Changes**
+
+- Made the `random_mode` field in the `condition` processor optional.
+
+**Fixes**
+
+- Fixed the `reference` processor not working.
+- Fixed a chunk saving error that could occur when using C2ME.
+
 ## 1.3.7
 
 ### Mod Changes
