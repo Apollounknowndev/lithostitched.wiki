@@ -13,7 +13,7 @@
 **Fixes**
 
 - Fixed the `reference` processor not working.
-- Fixed a chunk saving error that could occur when using C2ME.
+- Fixed a rare chunk saving error/crash that could occur with jigsaw structures which was amplified when using C2ME.
 
 ## 1.3.7
 
