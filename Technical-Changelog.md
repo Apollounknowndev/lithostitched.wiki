@@ -1,3 +1,52 @@
+## 1.3.9
+
+First version on 1.21.4! 1.21.2 support has been dropped.
+
+### Mod Changes
+
+**New Features**
+
+- Added `block_state` block predicate type. It takes a `properties` field, which is a block state predicate.
+- Added `offset` placement modifier type as a more configurable version of vanilla's `random_offset`. It takes an `x_offset`, `y_offset` and `z_offset` integer provider field. These fields can be omitted for an offset of 0 on that axis. Offsets on the x/z axis are clamped from -16 to 16, y axis is unclamped.
+
+**Changes**
+- Renamed the `remove_structures_from_structure_set` worldgen modifier to `remove_structure_set_entries` for consistency.
+- Changed the syntax of most worldgen modifiers slightly. 
+
+Fields for the target element to be modified (e.g. the `template_pool` field in the `add_template_pool_elements` modifier) are now plural and are *sets*, meaning they can also take lists of elements or a #-prefixed element tag.
+
+Old syntax:
+```json
+{
+  "type": "lithostitched:add_template_pool_elements",
+  "template_pool": "minecraft:trial_chambers/decor",
+  "elements": []
+}
+```
+
+New syntax:
+```json
+{
+  "type": "lithostitched:add_template_pool_elements",
+  "template_pools": [ // This can still be a single element, the list is an example
+    "minecraft:trial_chambers/decor"
+    "example:some_other_pool"
+  ],
+  "elements": []
+}
+```
+
+This applies to:
+- `base_feature` in `stack_feature`
+- `structure_set` in `add_structure_set_entries` and `remove_structure_set_entries`
+- `structure` in `set_pool_aliases` and `set_structure_spawn_condition`
+- `template_pool` in `add_template_pool_elements` and `set_pool_element_processors`
+- `processor_list` in `add_processor_list_processors`
+
+**The old format is currently still supported!** Support for the old format will be removed upon the release of Lithostitched v1.4 in January 2025.
+
+---
+
 ## 1.3.8
 
 ### Mod Changes
@@ -14,6 +63,8 @@
 
 - Fixed the `reference` processor not working.
 - Fixed a rare chunk saving error/crash that could occur with jigsaw structures which was amplified when using C2ME.
+
+---
 
 ## 1.3.7
 
