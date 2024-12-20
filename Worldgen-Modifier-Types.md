@@ -45,7 +45,7 @@ The `add_biome_spawns` modifier adds mob spawns to biome entries.
 }
 ```
 
-- `biomes`: Either a biome, a list of biomes, or a biome tag that defines what biomes the mobs should be added to.
+- `biomes`: A biome [[set|Terms-To-Know#object-set]].
 - `spawns`: Either a single entry or a list of entries of spawner data. Identical format to spawner data entries in biome files, but mob categories are assigned automatically.
 
 ---
@@ -62,8 +62,8 @@ The `remove_biome_spawns` modifier removes mob spawns from biome entries.
 }
 ```
 
-- `biomes`: Either a biome, a list of biomes, or a biome tag that defines what biomes the mobs should be removed from.
-- `mobs`: Either an entity type, a list of entity types, or an entity type tag that defines what mobs should be removed.
+- `biomes`: A biome [[set|Terms-To-Know#object-set]].
+- `mobs`: An entity [[set|Terms-To-Know#object-set]].
 
 ---
 
@@ -86,7 +86,7 @@ The `replace_climate` modifier replaces the climate settings of biome entries.
 }
 ```
 
-- `biomes`: Either a biome, a list of biomes, or a biome tag that defines what biomes the modifier should replace the climate of.
+- `biomes`: A biome [[set|Terms-To-Know#object-set]].
 - `climate`: The climate settings to use for the listed biomes. Contains four fields:
   - `temperature`
   - `downfall`
@@ -116,8 +116,8 @@ The `replace_effects` modifier replaces the effects setting of biome entries.
 }
 ```
 
-- `biomes`: Either a biome, a list of biomes, or a biome tag that defines what biomes the modifier should replace the special effects of.
-- `effects`: The special effects settings to use for the listed biomes. Contains many fields, see the Minecraft wiki's page on [biome format](https://minecraft.wiki/w/Biome_definition) for a description of each field.
+- `biomes`: A biome [[set|Terms-To-Know#object-set]].
+- `effects`: The special effects settings to use for the listed biomes. See the wiki page on [biome format](https://minecraft.wiki/w/Biome_definition) for more details. **All fields inside it are optional here!**
 
 ---
 
@@ -134,8 +134,8 @@ The `add_features` modifier adds placed features entries to biome entries in a g
 }
 ```
 
-- `biomes`: Either a biome, a list of biomes, or a biome tag that defines what biomes the features should be added to.
-- `features`: Either a placed feature, a list of placed features, or a placed feature tag that defines what features should be added to the specified biomes.
+- `biomes`: A biome [[set|Terms-To-Know#object-set]].
+- `features`: A placed feature [[set|Terms-To-Know#object-set]].
 - `step`: The generation step that the placed features should be added to. The steps are as follows:
     - `raw_generation`
     - `lakes`
@@ -168,8 +168,8 @@ The `remove_features` modifier removes placed features entries from biome entrie
 }
 ```
 
-- `biomes`: Either a biome, a list of biomes, or a biome tag that defines what biomes the features should be removed from.
-- `features`: Either a placed feature, a list of placed features, or a placed feature tag that defines what features should be removed from the specified biomes.
+- `biomes`: A biome [[set|Terms-To-Know#object-set]].
+- `features`: A placed feature [[set|Terms-To-Know#object-set]].
 - `step`: The generation step that the placed features should be removed from.
 
 ---
@@ -181,12 +181,12 @@ The `stack_feature` modifier stacks a placed feature with a given configured fea
 ```json
 {
   "type": "lithostitched:stack_feature",
-  "base_feature": "minecraft:trees_birch_and_oak",
+  "base_features": "minecraft:trees_birch_and_oak",
   "stacked_feature": "example:fallen_leaves_birch_and_oak"
 }
 ```
 
-- `base_feature`: The configured feature that the placed feature should stack with.
+- `base_features`: A configured feature [[set|Terms-To-Know#object-set]].
 - `stacked_feature`: The placed feature to stack onto the base feature.
 
 ---
@@ -198,7 +198,7 @@ The `add_structure_set_entries` modifier adds structure entries to a structure s
 ```json
 {
   "type": "lithostitched:add_structure_set_entries",
-  "structure_set": "minecraft:nether_complexes",
+  "structure_sets": "minecraft:nether_complexes",
   "entries": [
     {
       "structure": "example:village_nether",
@@ -208,26 +208,26 @@ The `add_structure_set_entries` modifier adds structure entries to a structure s
 }
 ```
 
-- `structure_set`: The structure set the structure entries should be added to.
-- `emtries`: A list of structure entries, with the same format as the `structures` field in structure set files.
+- `structure_sets`: A structure set [[set|Terms-To-Know#object-set]].
+- `entries`: A list of structure entries, with the same format as the `structures` field in structure set files.
 
 ---
 
-### `remove_structures_from_structure_set`
+### `remove_structure_set_entries`
 
-The `remove_structures_from_structure_set` modifier removes structure from a structure set.
+The `remove_structure_set_entries` modifier removes structure from a structure set.
 
 ```json
 {
   "type": "lithostitched:remove_structures_from_structure_set",
-  "structure_set": "minecraft:shipwrecks",
+  "structure_sets": "minecraft:shipwrecks",
   "structures": [
     "minecraft:shipwreck_beached"
   ]
 }
 ```
 
-- `structure_set`: The structure set the structures should be removed from.
+- `structure_sets`: A structure set [[set|Terms-To-Know#object-set]].
 - `structures`: A list of structures to remove from the set.
 
 ---
@@ -239,7 +239,7 @@ The `set_structure_spawn_condition` modifier type sets a [structure spawn condit
 ```json
 {
   "type": "lithostitched:set_structure_spawn_condition",
-  "structure": "minecraft:pillager_outpost",
+  "structures": "minecraft:pillager_outpost",
   "spawn_condition": {
     "type": "lithostitched:height_filter",
     "range_type": "absolute",
@@ -253,7 +253,7 @@ The `set_structure_spawn_condition` modifier type sets a [structure spawn condit
 }
 ```
 
-- `structure`: The structure to attach a spawn condition to.
+- `structures`: A structure [[set|Terms-To-Know#object-set]].
 - `spawn_condition`: The spawn condition to put on the structure.
 - `append`: Whether to append the spawn condition rather than replace any existing ones. Defaults to `true`.
 
@@ -261,12 +261,12 @@ The `set_structure_spawn_condition` modifier type sets a [structure spawn condit
 
 ### `add_template_pool_elements`
 
-The `add_template_pool_elements` modifier adds template pool elements to a template pools.
+The `add_template_pool_elements` modifier adds template pool elements to a template pool.
 
 ```json
 {
   "type": "lithostitched:add_template_pool_elements",
-  "template_pool": "minecraft:village/plains/houses",
+  "template_pools": "minecraft:village/plains/houses",
   "elements": [
     {
       "weight": 2,
@@ -281,7 +281,7 @@ The `add_template_pool_elements` modifier adds template pool elements to a templ
 }
 ```
 
-- `template_pool`: The template pool the elements should be added to.
+- `template_poos`: A template pool [[set|Terms-To-Know#object-set]].
 - `elements`: A list of template pool elements, with the same format as the `elements` field in template pool files.
 
 ---
@@ -300,7 +300,7 @@ The `set_pool_element_processors` modifier sets structure processors directly on
 }
 ```
 
-- `template_pool`: The template pool to target.
+- `template_pools`: A template pool [[set|Terms-To-Know#object-set]].
 - `locations`: An optional id or list of ids. Template pool elements that place a structure with an id in this field will be given the processor list. If not present, *all* pool elements will get the processor list.
 - `processor_list`: The processor list to add.
 - `append`: Whether to append the processor list rather than replace any existing processors. Defaults to `true`.
@@ -338,7 +338,7 @@ The `add_processor_list_processors` modifier adds structure processors to a proc
 }
 ```
 
-- `processor_list`: The processor list the processors should be added to.
+- `processor_list`: A processor list [[set|Terms-To-Know#object-set]].
 - `processors`: A list of structure processors to be added to the list.
 
 ---
@@ -364,7 +364,7 @@ The `set_pool_aliases` modifier sets pool alias bindings for a given jigsaw stru
 }
 ```
 
-- `structure`: The structure to set the pool aliases for. **Must be a jigsaw structure, vanilla or Lithostitched!**
+- `structure`: A structure [[set|Terms-To-Know#object-set]].. **All referenced structures must be jigsaw structures, vanilla or Lithostitched!**
 - `pool_aliases`: The list of pool aliases to set for the structure.
 - `append`: Whether or not to append the pool aliases instead of overriding them. Defaults to true.
 
