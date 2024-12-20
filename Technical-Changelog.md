@@ -1,3 +1,11 @@
+## 1.3.0
+
+### Mod Changes
+
+**Fixes**
+
+- Fixed the `condition` processor not matching input blocks correctly when the block has already been processed.
+
 ## 1.3.9
 
 First version on 1.21.4! 1.21.2 support has been dropped.
