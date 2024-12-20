@@ -1,6 +1,8 @@
 ## Object Set
 
-An object **set** is either a single object, a list of objects, or a #-prefixed tag of objects. 
+> In the vanilla code, this is a `HolderSet`/`RegistryEntryList`.
+
+An object **set** is either a single object, a list of objects, or a #-prefixed tag of objects.
 
 For example, an item set can be any of these three things:
 
