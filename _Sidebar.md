@@ -1,6 +1,7 @@
 # Lithostitched
 
 - [How to Use](How-to-Use)
+- [Terms Used](Terms-Used)
 - [Technical Changelog](Technical-Changelog)
 
 ## Worldgen Modifiers
