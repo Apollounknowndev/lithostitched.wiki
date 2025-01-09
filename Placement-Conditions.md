@@ -1,4 +1,4 @@
-Structures can be given more refined spawning conditions with the `lithostitched:delegating` structure type. Below is the list of available structure conditions.
+Structures and placed features can be given more refined spawning conditions with the `lithostitched:delegating` structure type and `lithostitched:condition` placement modifier respectively. Below is the list of available placement conditions.
 
 ### `true`
 
@@ -8,7 +8,7 @@ Always passes. No further fields.
 
 ### `all_of`
 
-Checks a list of structure conditions. If all pass, this passes.
+Checks a list of placement conditions. If all pass, this passes.
 
 ```json
 {
@@ -27,7 +27,7 @@ Checks a list of structure conditions. If all pass, this passes.
 
 ### `any_of`
 
-Checks a list of structure conditions. If any pass, this passes.
+Checks a list of placement conditions. If any pass, this passes.
 
 
 ```json
@@ -47,7 +47,7 @@ Checks a list of structure conditions. If any pass, this passes.
 
 ### `multiple_of`
 
-Checks a list of structure conditions. If the number of predicates in the `allowed_count` pass, this predicate passes.
+Checks a list of placement conditions. If the number of predicates in the `allowed_count` pass, this predicate passes.
 
 ```json
 {
@@ -70,8 +70,32 @@ Checks a list of structure conditions. If the number of predicates in the `allow
 }
 ```
 
-- `predicates`: A list of structure conditions.
+- `predicates`: A list of placement conditions.
 - `allowed_count`: An integer range (64, [64,96], {"min_inclusive":64,"max_inclusive":96}).
+
+---
+
+### `grid`
+
+Checks a condition multiple times over an area in a grid pattern.
+
+```json
+{
+  "type": "lithostitched:grid",
+  "radius": 80,
+  "distance_between_points": 16,
+  "condition": {
+    "type": "lithostitched:in_biome",
+    "biomes": "#minecraft:is_river"
+  },
+  "allowed_count": 0
+}
+```
+
+- `condition`: The placement condition to check.
+- `radius`: The radius of the grid to search within.
+- `distance_between_points`: The distance between points checked in the grid. In the above example, every interval of 16 blocks will be checked between an offset of (-80, -80) to (80, 80).
+- `allowed_count`: An int range (`64`, `[64,96]`, `{"min_inclusive":64,"max_inclusive":96}`) to check.
 
 ---
 
@@ -88,7 +112,7 @@ Inverts the supplied condition. If the condition fails, this passes.
 }
 ```
 
-- `condition`: The structure conditions to invert.
+- `condition`: The placement conditions to invert.
 
 ---
 
@@ -106,7 +130,7 @@ Offsets the block position where the condition is checked.
 },
 ```
 
-- `condition`: The structure conditions to check.
+- `condition`: The placement conditions to check.
 - `offset`: The block pos for the offset, as a list of 3 integers.
 
 ---
@@ -144,7 +168,7 @@ Checks if the current position is in certain biome(s).
 }
 ```
 
-- `biomes`: A biome, list of biomes, or biome tag to check.
+- `biomes`: A biome set to check against.
 
 ---
 
