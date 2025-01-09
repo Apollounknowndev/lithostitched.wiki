@@ -92,11 +92,13 @@ Checks a position rule test.
     "max_dist": 10,
     "min_chance": 0.1,
     "min_dist": 0
-  }
+  },
+  "anchor": "piece"
 },
 ```
 
 - `predicate`: The position rule test to check.
+- `anchor`: The positional anchor to base the check on.  Possible fields are `structure_start` for current/vanilla behavior and `piece` for piece-relative position checks.
 
 ---
 
