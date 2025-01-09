@@ -15,6 +15,7 @@
 - [Configured Feature Types](Configured-Feature-Types)
 - [Block Predicate Types](Block-Predicate-Types)
 - [Block State Provider Types](Block-State-Provider-Types)
+- [Placement Modifier Types](Placement-Modifier-Types)
 
 ## Structures
 
