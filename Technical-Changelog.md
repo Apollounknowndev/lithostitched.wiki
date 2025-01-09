@@ -1,3 +1,27 @@
+## 1.4
+
+### Mod Changes
+
+**New Features**
+
+- Added `grid` placement/structure condition for applying multiple structure conditions over an area in a grid pattern. See the placement condition page for details.
+- Added `condition` placement modifier which allows placement modifiers to be conditionally placed based on structure condition(s).
+- Added `noise_slope` placement modifier as a more configurable version of the vanilla `noise_based_count` placement modifier.
+
+**Changes**
+
+- **Removed the old format of using singular target names (e.g. `structure`, `template_pool` from most worldgen modifiers.** This was deprecated in 1.3.9 last month for removal in 1.4.
+- Added optional `anchor` field to `position` processor condition. Possible fields are `structure_start` for current/vanilla behavior and `piece` for piece-relative position checks.
+- Renamed structure conditions to placement conditions internally.
+
+**Fixes**
+
+- Fixed non-Lithostitched template pool injection not being applied correctly.
+- Fix processor lists functioning incorrectly with the `apply_random` processor.
+
+
+---
+
 ## 1.3.10
 
 ### Mod Changes
@@ -5,6 +29,8 @@
 **Fixes**
 
 - Fixed the `condition` processor not matching input blocks correctly when the block has already been processed.
+
+---
 
 ## 1.3.9
 
