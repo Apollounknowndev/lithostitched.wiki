@@ -1,6 +1,6 @@
 Lithostitched 1.4 comes with a small breaking change to worldgen modifiers.
 
-Fields for the target element to be modified (e.g. the `template_pool` field in the `add_template_pool_elements` modifier) are now plural and are *sets*, meaning they can also take lists of elements or a #-prefixed element tag.
+Fields for the target element to be modified (e.g. the `template_pool` field in the `add_template_pool_elements` modifier) are now plural and are [[object sets|Terms-To-Know#object-set]], meaning they now accept lists of elements and #-prefixed tags of objects **on top of** a single object.
 
 Old syntax:
 ```json
