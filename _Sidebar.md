@@ -31,5 +31,6 @@
 
 ## Guides
 
+- [Migrating to 1.4](Migrating-To-1.4)
 - [Custom Trial Chambers Mobs](Custom-Trial-Chamber-Mobs)
 - [Custom Shipwreck Wood Types](Custom-Shipwreck-Wood-Types)
