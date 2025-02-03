@@ -71,7 +71,7 @@ Checks a list of placement conditions. If the number of predicates in the `allow
 ```
 
 - `predicates`: A list of placement conditions.
-- `allowed_count`: An integer range (64, [64,96], {"min_inclusive":64,"max_inclusive":96}).
+- `allowed_count`: An integer range (`64`, `[64,96]`, `{"min_inclusive":64,"max_inclusive":96}`).
 
 ---
 
