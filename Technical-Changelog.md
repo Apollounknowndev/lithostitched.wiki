@@ -6,14 +6,12 @@
 
 - Added the `delegating` pool element type. It holds all functionality of the `guaranteed` and `limited` pool element types with some additional functionality such as piece-based terrain adaption. **This does not replace the other pool element types!**
 
-**Changes**
-
-- The `min_depth` field on the `guaranteed` and `limited` pool element types is now optional.
-
 **Fixes**
 
 - Fixed the `limited` pool element being prioritized in placement similar to the `guaranteed` pool element.
 - Fixed tags in the `apply_random` processor type not validating.
+
+---
 
 ## 1.4
 
