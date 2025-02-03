@@ -16,12 +16,13 @@
 - [Block Predicate Types](Block-Predicate-Types)
 - [Block State Provider Types](Block-State-Provider-Types)
 - [Placement Modifier Types](Placement-Modifier-Types)
+- [Placement Conditions](Placement-Conditions)
 
 ## Structures
 
 - [Structure Types](Structure-Types)
-- [Structure Spawn Conditions](Structure-Spawn-Conditions)
 - [Pool Element Types](Template-Pool-Element-Types)
+- [Placement Conditions](Placement-Conditions)
 
 ### Processor Lists
 
