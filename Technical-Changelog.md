@@ -1,7 +1,5 @@
 ## 1.4.2
 
-### Mod Changes
-
 **New Features**
 
 - Added the `delegating` pool element type. It holds all functionality of the `guaranteed` and `limited` pool element types with some additional functionality such as piece-based terrain adaption. **This does not replace the other pool element types!**
@@ -14,8 +12,6 @@
 ---
 
 ## 1.4
-
-### Mod Changes
 
 **New Features**
 
@@ -39,8 +35,6 @@
 
 ## 1.3.10
 
-### Mod Changes
-
 **Fixes**
 
 - Fixed the `condition` processor not matching input blocks correctly when the block has already been processed.
@@ -50,8 +44,6 @@
 ## 1.3.9
 
 First version on 1.21.4! 1.21.2 support has been dropped.
-
-### Mod Changes
 
 **New Features**
 
@@ -98,8 +90,6 @@ This applies to:
 
 ## 1.3.8
 
-### Mod Changes
-
 **New Features**
 
 - Added `schedule_tick` processor, which will schedule block and fluid ticking.
@@ -117,8 +107,6 @@ This applies to:
 
 ## 1.3.7
 
-### Mod Changes
-
 **Changes**
 
 - Added the `min_depth` field to the `limited` pool element type.
@@ -134,8 +122,6 @@ This applies to:
 ---
 
 ## 1.3.5
-
-### Mod Changes
 
 Lots of new features and changes this release!
 
@@ -200,7 +186,7 @@ Because there is so many new features, the changelog won't include format detail
 - Fixed the `reference` processor not being able to modify blocks multiple times.
 - Fixed `set_pool_aliases` modifiers not working consistently on Trial Chambers.
 
-### Non-Mod Changes
+**Non-Mod Changes**
 
 - Updated the generator site for all the new changes.
 - Added a placed feature generator to the site.
@@ -209,11 +195,11 @@ Because there is so many new features, the changelog won't include format detail
 
 ## 1.3.4
 
-### Mod Changes
+**Additions**
 
 - Added the ability to customize shipwreck wood types using a processor list tag.
 
-### Non-Mod Changes
+**Non-Mod Changes**
 
 - Updated the wiki with a new Guides section for guides on features like custom shipwreck palettes and custom trial chambers mobs.
 
@@ -221,7 +207,7 @@ Because there is so many new features, the changelog won't include format detail
 
 ## 1.3.3 (1.20.1 only)
 
-### Mod Changes
+**Changes**
 
 - Fixed modifier predicates. If a modifier predicate doesn't pass, the entire modifier won't be registered.
 - Massive internal refactoring to `Modifier` to align it with the 1.21 version.
@@ -230,11 +216,11 @@ Because there is so many new features, the changelog won't include format detail
 
 ## 1.3.1b (1.20.1 only)
 
-### Mod Changes
+**Fixes**
 
 - Fixed the `delegating` structure type not working.
 
-### Non-Mod Changes
+**Non-Mod Changes**
 
 - Updated the Lithostitched generator site to enforce inlining a delegate structure in the `delegating` structure type, as references weren't allowed.
 
@@ -242,7 +228,7 @@ Because there is so many new features, the changelog won't include format detail
 
 ## 1.3.1a
 
-### Mod Changes
+**Changes**
 
 - Added a `dimension` field to the `wrap_noise_router` modifier type, being an id for a dimension. The dimension referenced doesn't have to exist.
 
@@ -250,7 +236,7 @@ Because there is so many new features, the changelog won't include format detail
 
 ## 1.3.1
 
-### Mod Changes
+**Additions**
 
 - Added the `wrap_density_function` and `wrap_noise_router` worldgen modifier types, allowing for density function injection.
   - Both have a `priority` field, being an int representing the priority the modifier takes in wrapping around density functions/noise router entries. These modifiers are applied in ascending priority order (low -> high values). Defaults to 1000.
@@ -275,7 +261,7 @@ Because there is so many new features, the changelog won't include format detail
   - `original_marker` is a marker to get the original density function without other mod/datapack's wrappings around it.
 
 
-### Non-Mod Changes
+**Non-Mod Changes**
 
 - Updated the Lithostitched generator site with new worldgen modifier and density function types, adding a density function generator as well.
 
@@ -283,7 +269,7 @@ Because there is so many new features, the changelog won't include format detail
 
 ## 1.3.0
 
-### Mod Changes
+**Additions**
 
 - Brought the 1.20.1 version up to speed with the 1.21 version. They will be the two main supported versions for the foreseeable future. 
 - Added processor list injection with the `add_processor_list_processors` worldgen modifier type.
@@ -292,7 +278,7 @@ Because there is so many new features, the changelog won't include format detail
 - Added an optional `heightmap` field to the `height_filter` structure condition.
 - Removed the `apply_with_chance` pool alias type.
 
-### Non-Mod Changes
+**Non-Mod Changes**
 
 - Fully restructured the wiki to be easier to navigate.
 - Added a technical changelog (that's where you are right now!).
