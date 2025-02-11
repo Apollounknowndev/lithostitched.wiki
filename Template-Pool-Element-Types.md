@@ -19,7 +19,7 @@ The `delegating` pool element type holds all custom pool element functionality i
 
 - `delegate`: The pool element that will actually be placed in the world. **This is the only required field.**
 - `allowed_depth`: The jigsaw depth values the piece can generate in, as an integer range (`64`, `[64,96]`, `{"min_inclusive":64,"max_inclusive":96}`).
-= `forced_count`: The number of times this element should be forced to generate, as an integer above 0. Cannot be used with `max_count`.
+- `forced_count`: The number of times this element should be forced to generate, as an integer above 0. Cannot be used with `max_count`.
 - `max_count`: The maximum number of times this element can generate, as an integer at or above 0. Cannot be used with `force_count`.
 - `override_terrain_adaption`: The terrain adaption this piece should use, taking precedent over the structure's terrain adaption. Can `none`, `beard_thin`, `beard_box`, `bury`, or `encapsulate` (last is only present on 1.21+).
 
