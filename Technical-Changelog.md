@@ -1,3 +1,11 @@
+## 1.4.4
+
+**Fixes**
+
+- Fixed several issues with the `replace_effects` worldgen modifier.
+
+---
+
 ## 1.4.2
 
 **New Features**
