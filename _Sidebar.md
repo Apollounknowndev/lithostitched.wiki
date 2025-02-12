@@ -32,6 +32,7 @@
 
 ## Guides
 
-- [Migrating to 1.4](Migrating-To-1.4)
+- [Adding Entries to Template Pools](Adding-Entries-to-Template-Pools)
 - [Custom Trial Chambers Mobs](Custom-Trial-Chamber-Mobs)
 - [Custom Shipwreck Wood Types](Custom-Shipwreck-Wood-Types)
+- [Migrating to 1.4](Migrating-To-1.4)
