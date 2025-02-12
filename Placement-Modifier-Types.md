@@ -2,7 +2,7 @@
 
 The `condition` placement modifier tests a placement condition to see if the placed feature should be placed at its current position.
 
-```
+```json
 {
   "type": "lithostitched:condition",
   "condition": {
