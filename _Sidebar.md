@@ -4,6 +4,13 @@
 - [Terms To Know](Terms-To-Know)
 - [Technical Changelog](Technical-Changelog)
 
+## Guides
+
+- [Adding Entries to Template Pools](Adding-Entries-to-Template-Pools)
+- [Custom Trial Chambers Mobs](Custom-Trial-Chamber-Mobs)
+- [Custom Shipwreck Wood Types](Custom-Shipwreck-Wood-Types)
+- [Migrating to 1.4](Migrating-To-1.4)
+
 ## Worldgen Modifiers
 
 - [Introduction](Intro-To-Worldgen-Modifiers)
@@ -29,10 +36,3 @@
 - [Processor Types](Processor-Types)
 - [Processor Conditions](Processor-Conditions)
 - [Block Entity Modifier Types](Block-Entity-Modifier-Types)
-
-## Guides
-
-- [Adding Entries to Template Pools](Adding-Entries-to-Template-Pools)
-- [Custom Trial Chambers Mobs](Custom-Trial-Chamber-Mobs)
-- [Custom Shipwreck Wood Types](Custom-Shipwreck-Wood-Types)
-- [Migrating to 1.4](Migrating-To-1.4)
