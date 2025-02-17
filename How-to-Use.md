@@ -19,6 +19,6 @@ repositories {
 
 // Add the mod as a dependency in the `dependencies` block
 dependencies {
-    modImplementation("maven.modrinth:lithostitched:1.3.0")
+    modImplementation "maven.modrinth:lithostitched:1.4.4-fabric-1.21.4"
 }
 ```
