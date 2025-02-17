@@ -1,3 +1,11 @@
+## 1.4.5
+
+**Fixes**
+
+- Fixed a crash when using the `set_structure_spawn_condition` modifier on Trial Chambers.
+
+---
+
 ## 1.4.4
 
 **Fixes**
