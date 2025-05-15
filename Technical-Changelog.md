@@ -4,6 +4,8 @@
 
 - Added an optional `condition` field to the `delegating` pool element type, allowing placement conditions to be used on individual pool elements.
 
+---
+
 ## 1.4.5
 
 **Fixes**
