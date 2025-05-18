@@ -2,6 +2,14 @@
 
 **Changes**
 
+- Moved the `Template pool fallback chain found:` warning behind a `log_debug_messages` config option. 
+
+---
+
+## 1.4.7
+
+**Changes**
+
 - Added an optional `condition` field to the `delegating` pool element type, allowing placement conditions to be used on individual pool elements.
 
 ---
