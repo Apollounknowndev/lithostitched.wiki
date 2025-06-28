@@ -1,3 +1,9 @@
+## 1.4.9
+
+**Additions**
+
+- Added the `sample_noise_router` placement condition, identical to `sample_density` except the `density_function` density function field is replaced with a `target` noise router target field.
+
 ## 1.4.8
 
 **Changes**
