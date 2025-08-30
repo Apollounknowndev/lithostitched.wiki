@@ -1,3 +1,27 @@
+## 1.5.0 (Beta 2)
+
+**New Features**
+
+- Added a system for creating custom bandlands like the vanilla Badlands biomes. A wiki page on these is coming soon™️.
+- Added an experimental system for injecting new structure templates into structures that use hardcoded structure template lists. Currently this only applies for Ruined Portals. A wiki page on these is coming soon™️.
+- Added `in_structure` block predicate, checking for if there's structure(s) within a given radius of the current position.
+
+**Changes**
+
+- A handful of changes to Lithostitched jigsaw structures.
+  - Added optional boolean field `fixed_rotation`. If set to `true`, the structure will not randomly rotate when placed.
+  - Increased the max `size` value to 128.
+  - Backported the 1.21.9 changes to `max_distance_from_center`. The field can now be an object with separate `horizontal` and `vertical` values.
+- Several additions to the `delegating` pool element type.
+  - `name`: An optional resource location. When calculating the number of a pool element placed in a structure, elements with the `name` field will count as the same element.
+  - `allow_bounding_box_collisions`: An optional boolean. When true, the element can place even if it would collide with other elements in the structure. Handle with care!
+  - `other_pieces_can_intersect`: An optional boolean. When true, other elements can place even if they would collide with this element.
+- Added a `priority` field to all modifier types. Modifiers are now applied in ascending order of priority instead of by the internal modifier phase system.
+- Added a `placement_type` field to the `stack_feature` modifier, allowing you to set the placement type for the feature stack.
+- Improved the generation speed of Lithostitched's jigsaw structure using optimizations from [Structure Layout Optimizer](https://modrinth.com/mod/structure-layout-optimizer).
+
+---
+
 ## 1.4.9
 
 **New Features**
