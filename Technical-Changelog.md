@@ -1,3 +1,17 @@
+## 1.5.0 (Beta 4)
+
+**New Features**
+
+- Added processor lists for end cities, igloos, nether fossils, ruined portals, and woodland mansions.
+
+**Changes**
+
+- Finished the structure template injection system. It is now possible to inject new pieces into shipwrecks, nether fossils, and woodland mansions.
+
+**Fixes**
+
+- `add_surface_rule` modifiers now respect the `priority` field.
+
 ## 1.5.0 (Beta 2)
 
 **New Features**
