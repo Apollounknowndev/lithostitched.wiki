@@ -1,3 +1,33 @@
+## 1.5.0 (Beta 5)
+
+Last big new batch of features for 1.5!
+
+**New Features**
+
+- Added a folder for surface rules. They can be placed in `lithostitched/surface_rule`.
+- Added a `reference` surface rule type. It accepts a surface rule set, meaning tags are supported.
+- Added four new surface rule conditions.
+  - Added `all_of` and `any_of` conditions for easy checking of multiple conditions at once.
+  - Added `biome` condition, a more configurable version of vanilla's `biome` condition that accepts a single biome or biome tag on top of a list.
+  - Added `slope` condition, a more configurable version of vanilla's `steep` condition.
+
+**Changes**
+
+- The `dungeon_invalid_blocks` field in `dungeon` features now accepts a single block or list of blocks instead of exclusively tags.
+- In all places that accept an inclusive range of ints (e.g. `64`, `[64,96]`, `{"min_inclusive":64,"max_inclusive":96}`), the object version can omit `min_inclusive` or `max_inclusive` to have an unbound min/max value. This impacts the following:
+  - `allowed_count` in `multiple_of` block predicate
+  - `allowed_count` in `grid` placement condition
+  - `allowed_count` in `multiple_of` placement condition
+  - `permitted_range` in `height_filter` placement condition
+  - `allowed_depth` in `delegating` pool element
+  - `height_difference` in new `slope` surface condition
+
+**Fixes**
+
+- Fixed a small parity discrepancy between vanilla and modded bandlands in the `wrapped` band type
+
+---
+
 ## 1.5.0 (Beta 4)
 
 **New Features**
@@ -11,6 +41,8 @@
 **Fixes**
 
 - `add_surface_rule` modifiers now respect the `priority` field.
+
+---
 
 ## 1.5.0 (Beta 2)
 
