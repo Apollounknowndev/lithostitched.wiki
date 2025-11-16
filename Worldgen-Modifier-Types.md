@@ -281,7 +281,7 @@ The `add_template_pool_elements` modifier adds template pool elements to a templ
 }
 ```
 
-- `template_poos`: A template pool [[set|Terms-To-Know#object-set]].
+- `template_pools`: A template pool [[set|Terms-To-Know#object-set]].
 - `elements`: A list of template pool elements, with the same format as the `elements` field in template pool files.
 
 ---
