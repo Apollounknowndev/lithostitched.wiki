@@ -13,7 +13,7 @@ Non condition-related
 
 ### `condition`
 
-Versatile processor that can replicate the functionality of most other processors using the [processor condition](Processor-Condition) system.
+Versatile processor that can replicate the functionality of most other processors using the [processor condition](Processor-Conditions) system.
 
 ```json
 {
