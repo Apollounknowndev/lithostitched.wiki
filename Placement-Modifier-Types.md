@@ -18,7 +18,7 @@ The `condition` placement modifier tests a placement condition to see if the pla
 
 ### `noise_slope`
 
-The `noise_slope` placement modifier is a more configurable version of the `noise_based_count` placement modifier.
+The `noise_slope` placement modifier is a more configurable version of the `noise_based_count` placement modifier. The number of placements is defined as ceil(noise output * `slope`) + `offset`.
 
 ```json
 {
