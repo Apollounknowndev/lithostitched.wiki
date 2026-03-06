@@ -1,3 +1,32 @@
+## 1.6.0
+
+**New Features**
+
+- Biome Injectors: A data-driven solution to biome layout compatibility. Unlike any other current biome layout mod, it supports **using arbitrary density functions as parameters**.
+  - A wiki page on these will be coming soon.
+- Regions: An optional system that divides the world up into regions for biome projects to add their biomes to.
+  - A wiki page on these will be coming soon.
+- Density Functions:
+  - `fast_noise`: Use FastNoiseLite in density functions! A wiki page on this will be coming soon.
+  - `axis`: Returns the current position on the given axis.
+  - `ceil`: Ceiling function on input.
+  - `floor`: Floor function on input.
+  - `sin`: Sine function on input.
+  - `cos`: Cosine function on input.
+  - `sqrt`: Square root function on input.
+  - `mix`: Shorthand for often annoying to write linear interpolation functions.
+  - `shift`: Shift sample location of input.
+  - `select`: Selects a density function of multiple to sample based on the output of an input function.
+- Load Predicates: Modifier predicates return, and they work on biome injectors and regions too!
+  - A wiki page on these is coming soon.
+- Modifiers:
+  - Added an `injection_type` field to the `add_surface_rule` modifier type, which can either be `prepend` or `append`. Defaults to original behavior of `prepend`.
+- Structures:
+  - Added an `attributes` field to the `delegating` structure type, allowing you to set environment attributes on structures.
+    - **The client needs Lithostitched installed to be affected by this.**
+
+---
+
 ## 1.5.0 (Beta 5)
 
 Last big new batch of features for 1.5!
