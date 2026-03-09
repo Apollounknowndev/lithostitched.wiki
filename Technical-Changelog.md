@@ -1,3 +1,11 @@
+## 1.6.1
+
+**New Features**
+
+Added `dispatch_alternate_layout` biome injector type. It functions similarly to `force_placement`, but accepts a typical biome parameter list rather than a single biome.
+
+---
+
 ## 1.6.0
 
 **New Features**
