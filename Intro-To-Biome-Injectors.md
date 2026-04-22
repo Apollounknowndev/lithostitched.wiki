@@ -31,7 +31,7 @@ Further fields are defined based on the biome injector type.
 
 ## Parameter Maps
 
-A key advantage of Lithostitched's biome layout injection system compared to all others (Terrablender, Biolith, Blueprint) is being able to define **arbitrary biome parameters**. On top of using vanilla's `erosion`, `temperature`, etc. you can use arbitrary density functions as parameters.
+A key advantage of Lithostitched's biome layout injection system compared to all others (Terrablender, Biolith, Blueprint) is being able to define **arbitrary biome parameters**. On top of using vanilla's parameters (e.g. `erosion`, `temperature`), you can use arbitrary density functions as parameters.
 
 Here's an example injector that replaces any Overworld biome with the Infection biome if the `infection` density function permits it:
 
@@ -47,3 +47,7 @@ Here's an example injector that replaces any Overworld biome with the Infection 
   "biome": "my_mod:infection"
 }
 ```
+
+Parameters is an object that can contain the following:
+- Key: A hardcoded biome parameter (e.g. `erosion`, `temperature`) or a density function id (e.g. `minecraft:y`).
+- Value: A double range (e.g. `1`, `[0,1]`)
