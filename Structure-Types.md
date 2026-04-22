@@ -1,6 +1,6 @@
 ### `jigsaw`
 
-The `jigsaw` structure type is a slightly more configurable version of vanilla's `minecraft:jigsaw` structure type.
+The `jigsaw` structure type is a more configurable version of vanilla's `minecraft:jigsaw` structure type.
 
 ```json
 {
@@ -18,9 +18,9 @@ The `jigsaw` structure type is a slightly more configurable version of vanilla's
     }
   },
   "start_height": {
-    "absolute": -70
+    "absolute": 50
   },
-  "project_start_to_heightmap": "WORLD_SURFACE_WG",
+  "start_projection": "floor",
   "max_distance_from_center": 116,
   "use_expansion_hack": false
 }
@@ -28,6 +28,7 @@ The `jigsaw` structure type is a slightly more configurable version of vanilla's
 
 It's very similar to the vanilla jigsaw structure, with the following changes:
 
+- `start_projection`: The strategy for projecting the structure start. Can be a heightmap (just like in the `project_start_to_heightmap` field) or `ceiling`/`floor` to instead scan for any floor/ceiling. The latter makes placing structures on cave surfaces much easier.
 - `size`: The max is now `128`. The size can also be an int provider.
 - `fixed_rotation`: An optional boolean field. If set to `true`, the structure will not randomly rotate when placed.
 
