@@ -28,3 +28,22 @@ All biome injectors have three fields:
 - `dimension`: The dimension to apply the biome injector to.
 
 Further fields are defined based on the biome injector type.
+
+## Parameter Maps
+
+A key advantage of Lithostitched's biome layout injection system compared to all others (Terrablender, Biolith, Blueprint) is being able to define **arbitrary biome parameters**. On top of using vanilla's `erosion`, `temperature`, etc. you can use arbitrary density functions as parameters.
+
+Here's an example injector that replaces any Overworld biome with the Infection biome if the `infection` density function permits it:
+
+```json
+{
+  "type": "lithostitched:force_placement",
+  "dimension": "minecraft:overworld",
+  "parameters": {
+    "my_mod:infection_noise": {
+      "min_inclusive": 0.5
+    }
+  },
+  "biome": "my_mod:infection"
+}
+```
