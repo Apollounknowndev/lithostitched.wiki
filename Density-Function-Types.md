@@ -1,12 +1,15 @@
-### ``
+### `ceil`, `cos`, `floor`, `sin`, `sqrt`
 
-The `` density function 
+The listed density functions compute their respective mathematical functions.
 
 ```json
-
+{
+  "type": "lithostitched:sin",
+  "argument": 5
+}
 ```
 
-- ``: 
+- `argument`: The input density function. 
 
 ---
 
