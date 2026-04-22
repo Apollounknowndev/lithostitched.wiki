@@ -21,6 +21,7 @@
 
 - [Introduction](Intro-To-Worldgen-Modifiers)
 - [Worldgen Modifier Types](Worldgen-Modifier-Types)
+- [Regions](Regions)
 
 ## Biome Injectors
 
