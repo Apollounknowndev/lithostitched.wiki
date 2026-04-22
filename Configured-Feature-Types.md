@@ -164,7 +164,7 @@ The `dungeon` feature type is a more configurable version of the `minecraft:mons
 - `spawner_entity`: A weighted list of entities that can be in the spawner. Defaults to the vanilla spawner mob chances (50% zombie, 25% skeleton, 25% spider)
 - `floor_provider`: The block state provider for the floor of the dungeon. Defaults to the vanilla dungeon floor (75% mossy cobblestone, 25% cobblestone)
 - `wall_provider`: The block state provider for the walls of the dungeon. Defaults to just cobblestone.
-- `dungeon_invalid_blocks`: The block tag for the blocks that the dungeon cannot override. Defaults to `#minecraft:features_cannot_replace`.
+- `dungeon_invalid_blocks`: The block set for the blocks that the dungeon cannot override. Defaults to `#minecraft:features_cannot_replace`.
 - `loot_table`: The loot table for the chests to use. Defaults to `minecraft:chests/simple_dungeon`.
 
 ---
