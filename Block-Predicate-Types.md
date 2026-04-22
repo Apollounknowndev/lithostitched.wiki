@@ -1,3 +1,40 @@
+### `block_state`
+
+The `block_state` predicate checks, unsurprisingly, the block state of the given block.
+
+```json
+{
+  "type": "lithostitched:block_state",
+  "properties": {
+    "half": "upper"
+  }
+}
+```
+
+- `properties`: A list of block states that must match.
+
+---
+
+### `in_structure`
+
+The `in_structure` predicate checks for if the current position is in/around a structure.
+
+```json
+{
+  "type": "lithostitched:in_structure",
+  "structure": "minecraft:ancient_city",
+  "search_range": {
+    "horizontal": 4,
+    "vertical": 8
+  }
+}
+```
+
+- `structure`: The structure to check for. If omitted, *every* structure is checked for.
+- `search_range`: The range around the position to check for the structure. Can either be an object with separate `horizontal` and `vertical` fields, or a single integer representing both values.
+
+---
+
 ### `multiple_of`
 
 The `multiple_of` block predicate type will pass if a certain number of block predicates pass.
