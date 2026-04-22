@@ -1,4 +1,5 @@
 ### New Features
+- [Placed](#placed)
 - [Composite](#composite)
 - [Select](#select)
 - [Structure Template](#structure_template)
@@ -10,6 +11,21 @@
 - [Vines](#vines)
 - [Weighted Selector](#weighted_selector)
 - [Well](#well)
+
+---
+
+### `placed`
+
+The `placed` feature type places a single placed feature.
+
+```json
+{
+  "type": "lithostitched:placed",
+  "config": "my_mod:patch_flowers"
+}
+```
+
+`config` can be an inlined or referenced placed feature.
 
 ---
 
