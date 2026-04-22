@@ -28,6 +28,22 @@ The `delegating` pool element type holds all custom pool element functionality i
 
 ---
 
+### `feature`
+
+The `feature` pool element type is a more configurable version of vanilla's feature pool element that allows setting the element's simulated jigsaw block's `name` and `target_name` fields.
+
+```json
+{
+  "element_type": "minecraft:feature_pool_element",
+  "feature": "minecraft:sculk_patch_ancient_city",
+  "projection": "rigid",
+  "jigsaw_name": "minecraft:decoration",
+  "target_name": "minecraft:decoration"
+}
+```
+
+---
+
 ### `limited`
 
 The `limited` pool element type limits the amount of times a given pool element can be placed in a structure.
