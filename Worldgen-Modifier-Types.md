@@ -1,8 +1,9 @@
-### Biomes
+## Biomes
 - [Add biome spawns](#add_biome_spawns)
 - [Remove biome spawns](#remove_biome_spawns)
 - [Replace climate](#replace_climate)
 - [Replace effects](#replace_effects)
+- [Set biome attributes](#set_biome_attributes)
 
 ### Features
 - [Add features](#add_features)
@@ -11,12 +12,16 @@
 
 ### Structures
 - [Add structure set entries](#add_structure_set_entries)
-- [Remove structures from set](#remove_structures_from_structure_set)
+- [Remove structure set entries](#remove_structure_set_entries)
 - [Set structure spawn condition](#set_structure_spawn_condition)
+- [Set pool aliases](#set_pool_aliases)
+
+### Template Pools
 - [Add template pool elements](#add_template_pool_elements)
 - [Set pool element processors](#set_pool_element_processors)
+
+### Processor Lists 
 - [Add processor list processors](#add_processor_list_processors)
-- [Set pool aliases](#set_pool_aliases)
 
 ### Density Functions
 - [Wrap density function](#wrap_density_function)
@@ -24,6 +29,8 @@
 
 ### Misc
 - [Add surface rule](#add_surface_rule)
+- [Set dimension attributes](#set_dimension_attributes)
+- [Set timeline tracks](#set_timeline_tracks)
 - [Nothing](#no_op)
 
 ---
@@ -118,6 +125,29 @@ The `replace_effects` modifier replaces the effects setting of biome entries.
 
 - `biomes`: A biome [[set|Terms-To-Know#object-set]].
 - `effects`: The special effects settings to use for the listed biomes. See the wiki page on [biome format](https://minecraft.wiki/w/Biome_definition) for more details. **All fields inside it are optional here!**
+
+---
+
+### `set_biome_attributes`
+
+> 1.21.11+ Only!
+
+The `set_biome_attributes` modifier sets environment attributes on provided biome(s).
+
+```json
+{
+  "type": "lithostitched:set_biome_attributes",
+  "biomes": "minecraft:pale_garden",
+  "attributes": {
+    "visual/fog_start_distance": 0,
+    "visual/fog_end_distance": 16
+  }
+}
+```
+
+- `biomes`: A biome [[set|Terms-To-Know#object-set]].
+- `attributes`: A map of environment attributes, identical to vanilla's format.
+- `append`: Whether to append the environment attributes rather than replace all existing ones. Defaults to `true`.
 
 ---
 
