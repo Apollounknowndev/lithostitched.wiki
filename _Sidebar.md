@@ -12,11 +12,15 @@
 - [Custom Shipwreck Wood Types](Custom-Shipwreck-Wood-Types)
 - [Migrating to 1.4](Migrating-To-1.4)
 
+## General
+
+- [Load Predicates](Load-Predicates)
+- [Placement Conditions](Placement-Conditions)
+
 ## Worldgen Modifiers
 
 - [Introduction](Intro-To-Worldgen-Modifiers)
 - [Worldgen Modifier Types](Worldgen-Modifier-Types)
-- [Conditionally-Loaded Modifiers](Worldgen-Modifier-Load-Conditions)
 
 ## Features
 
@@ -30,7 +34,6 @@
 
 - [Structure Types](Structure-Types)
 - [Pool Element Types](Template-Pool-Element-Types)
-- [Placement Conditions](Placement-Conditions)
 
 ### Processor Lists
 
