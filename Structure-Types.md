@@ -1,9 +1,5 @@
 ### `jigsaw`
 
-> **NEW**
->
-> As of v1.3.5, vanilla's jigsaw structure uses Lithostitched's optimized system. The custom jigsaw version will remain for possible future additions.
-
 The `jigsaw` structure type is a slightly more configurable version of vanilla's `minecraft:jigsaw` structure type.
 
 ```json
@@ -30,7 +26,10 @@ The `jigsaw` structure type is a slightly more configurable version of vanilla's
 }
 ```
 
-It's very similar to the vanilla jigsaw structure, with the only notable change being that the `size` field is an integer provider. You can still put in values directly such as `"size": 7`, but you can also put in different integer providers to have varying max depths per structure.
+It's very similar to the vanilla jigsaw structure, with the following changes:
+
+- `size`: The max is now `128`. The size can also be an int provider.
+- `fixed_rotation`: An optional boolean field. If set to `true`, the structure will not randomly rotate when placed.
 
 ---
 
