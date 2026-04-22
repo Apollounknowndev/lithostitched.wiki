@@ -249,7 +249,7 @@ The `remove_structure_set_entries` modifier removes structure from a structure s
 
 ```json
 {
-  "type": "lithostitched:remove_structures_from_structure_set",
+  "type": "lithostitched:remove_structure_set_entries",
   "structure_sets": "minecraft:shipwrecks",
   "structures": [
     "minecraft:shipwreck_beached"
