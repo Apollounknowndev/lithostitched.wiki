@@ -56,4 +56,7 @@ The `delegating` structure type allows extra features to be applied on any struc
 ```
 
 - `delegate`: The delegate structure. Has to be an inlined structure.
-- `spawn_condition`: The [spawn condition](Placement-Conditions) for the structure. 
+- `spawn_condition`: An optional [spawn condition](Placement-Conditions) for the structure. 
+- `attributes`: An optional object of environment attributes to apply when a player is in the structure.
+  - This requires the **client** to have Lithostitched installed to work! If they don't have it installed, they won't see any different.
+  - Lithostitched adds a `lithostitched:structure/reset_music` boolean environment attribute. If set to `true` in a structure, the client will fade out the music playing when entering and existing the structure bounds.
