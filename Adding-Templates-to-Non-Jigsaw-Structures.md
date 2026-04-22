@@ -27,8 +27,29 @@ Here's an example worldgen modifier using this system
 ### Template Lists
 
 Template Lists, as their name suggests, hold a list of templates. Listed below are the existing template lists that can be injected into:
-- ``
-- ``
-- ``
-- ``
-- ``
+- `nether_fossil`
+- `shipwreck/beached`
+- `shipwreck/ocean`
+- `ruined_portal/standard`
+- `ruined_portal/giant`
+- `woodland_mansion/first_floor/1x1`
+- `woodland_mansion/first_floor/1x1_secret`
+- `woodland_mansion/first_floor/1x2_front`
+- `woodland_mansion/first_floor/1x2_side`
+- `woodland_mansion/first_floor/1x2_secret`
+- `woodland_mansion/first_floor/2x2`
+- `woodland_mansion/first_floor/2x2_secret`
+- `woodland_mansion/second_floor/1x1`
+- `woodland_mansion/second_floor/1x1_secret`
+- `woodland_mansion/second_floor/1x2_front`
+- `woodland_mansion/second_floor/1x2_side`
+- `woodland_mansion/second_floor/1x2_secret`
+- `woodland_mansion/second_floor/2x2`
+- `woodland_mansion/second_floor/2x2_secret`
+- `woodland_mansion/third_floor/1x1`
+- `woodland_mansion/third_floor/1x1_secret`
+- `woodland_mansion/third_floor/1x2_front`
+- `woodland_mansion/third_floor/1x2_side`
+- `woodland_mansion/third_floor/1x2_secret`
+- `woodland_mansion/third_floor/2x2`
+- `woodland_mansion/third_floor/2x2_secret`
