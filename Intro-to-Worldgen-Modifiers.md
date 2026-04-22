@@ -20,8 +20,11 @@ Here's an example worldgen modifier:
 }
 ```
 
-All worldgen modifiers have two fields:
+All worldgen modifiers have three fields:
 - `type`: The id of the worldgen modifier type.
-- `predicate`: The modifier predicate to check when worldgen modifiers are being applied. The predicate must pass for the modifier to be applied. Optional field, if left empty the modifier will always apply.
+- `predicate`: The load predicate to check when worldgen modifiers are being applied. The predicate must pass for the modifier to be applied. Optional field, if left empty the modifier will always apply.
+- `priority`: The priority of the modifier. Modifiers are applied in ascending `priority` field order (e.g. a modifier with `500` priority will run before one with `2000` priority.
+  - Defaults to `1000` for normal modifiers.
+  - Defaults to `2000` for `remove_*` modifiers.
 
 Further fields are defined based on the `type` field. For the `lithostitched:remove_features` type, there's three additional fields: `biomes`, `features`, and `step`.
