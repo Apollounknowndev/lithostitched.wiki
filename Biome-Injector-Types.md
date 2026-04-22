@@ -31,7 +31,7 @@ The `add_points` injector directly appends parameter points into the base biome 
 
 The `force_placement` injector forces a biome to place if certain conditions are met.
 
-- `parameters`: A map of density function ids or hardcoded climate names to a range of accepted values.
+- `parameters`: A [parameter map](Intro-To-Biome-Injectors#parameter-maps).
 - `region`: An optional identifier of the required region, explained later.
 
 ---
