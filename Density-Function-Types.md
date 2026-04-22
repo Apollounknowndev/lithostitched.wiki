@@ -104,7 +104,7 @@ The `select` density function selects a density function to compute based on the
 
 ### `fast_noise`
 
-The `fast_noise` density function samples a [fast noise config](Fast-Noise-Config) object.
+The `fast_noise` density function samples a [fast noise config](Fast-Noise-Configs) object.
 
 ```json
 {
