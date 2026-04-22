@@ -403,7 +403,7 @@ The `set_pool_aliases` modifier sets pool alias bindings for a given jigsaw stru
 
 The `add_structure_templates` modifier allows adding structure templates to select non-Jigsaw structures.
 
-You can find more information on this modifier [here](Adding-Templates-to-Non-Jigsaw-Structures).
+You can find more information on this modifier [here](Adding-Templates-to-Non‐Jigsaw-Structures).
 
 ---
 
