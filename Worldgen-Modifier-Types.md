@@ -264,7 +264,7 @@ The `remove_structure_set_entries` modifier removes structure from a structure s
 
 ### `set_structure_spawn_condition`
 
-The `set_structure_spawn_condition` modifier type sets a [structure spawn condition](Structure-Spawn-Conditions) onto a structure.
+The `set_structure_spawn_condition` modifier type sets a [spawn condition](Placement-Conditions) onto a structure.
 
 ```json
 {
