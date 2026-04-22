@@ -40,3 +40,8 @@
 - [Processor Types](Processor-Types)
 - [Processor Conditions](Processor-Conditions)
 - [Block Entity Modifier Types](Block-Entity-Modifier-Types)
+
+## Density Functions
+
+- [Density Function Types](Density-Function-Types)
+- [Fast Noise Configs](Fast-Noise-Configs)
