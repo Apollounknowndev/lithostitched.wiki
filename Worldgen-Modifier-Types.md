@@ -15,7 +15,7 @@
 - [Remove structure set entries](#remove_structure_set_entries)
 - [Set structure spawn condition](#set_structure_spawn_condition)
 - [Set pool aliases](#set_pool_aliases)
-- [Add structure templates(#add_structure_templates)
+- [Add structure templates](#add_structure_templates)
 
 ### Template Pools
 - [Add template pool elements](#add_template_pool_elements)
