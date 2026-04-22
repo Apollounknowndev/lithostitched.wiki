@@ -490,6 +490,7 @@ The `add_surface_rule` modifier adds surface rule data to dimension(s).
 
 - `levels`: A list of dimensions to apply the surface rule to.
 - `surface_rule`: The surface rule to add to the dimension's surface rules. Surface rules added via worldgen modifiers run before all defined in the noise settings file for the dimension.
+- `injection_type`: The injection type of the modifier. Can either be `prepend` (run before vanilla surface rules) or `append` (run after vanilla surface rules). Defaults to `prepend`.
 
 ---
 
