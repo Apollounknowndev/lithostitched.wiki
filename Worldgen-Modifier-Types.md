@@ -486,6 +486,64 @@ The `add_surface_rule` modifier adds surface rule data to dimension(s).
 
 ---
 
+### `set_dimension_attributes`
+
+> 1.21.11+ Only!
+
+The `set_dimension_attributes` modifier sets environment attributes on provided dimension type(s).
+
+```json
+{
+  "type": "lithostitched:set_dimension_attributes",
+  "dimension_types": "minecraft:the_nether",
+  "attributes": {
+    "visual/fog_start_distance": 50,
+    "visual/fog_end_distance": 250
+  }
+}
+```
+
+- `dimension_types`: A dimension type [[set|Terms-To-Know#object-set]].
+- `attributes`: A map of environment attributes, identical to vanilla's format.
+- `append`: Whether to append the environment attributes rather than replace all existing ones. Defaults to `true`.
+
+---
+
+### `set_timeline_tracks`
+
+> 1.21.11+ Only!
+
+The `set_timeline_tracks` modifier sets timeline tracks on provided timeline(s).
+
+```json
+{
+  "type": "lithostitched:set_timeline_tracks",
+  "timelines": "minecraft:day",
+  "tracks": {
+    "gameplay/sky_light_level": {
+      "modifier": "multiply",
+      "keyframes": [
+        {
+          "ticks": 12000,
+          "value": 1
+        },
+        {
+          "ticks": 24000,
+          "value": 0.5
+        }
+      ]
+    }
+  }
+}
+```
+
+- `timelines`: A timeline [[set|Terms-To-Know#object-set]].
+- `tracks`: A map of timeline tracks, identical to vanilla's format.
+- `append`: Whether to append the timeline tracks rather than replace all existing ones. Defaults to `true`.
+
+
+---
+
 ### `no_op`
 
 The `no_op` modifier does nothing. It's primary purpose is to allow worldgen modifiers to be disabled by datapacks.
