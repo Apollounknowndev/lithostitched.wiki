@@ -22,6 +22,11 @@
 - [Introduction](Intro-To-Worldgen-Modifiers)
 - [Worldgen Modifier Types](Worldgen-Modifier-Types)
 
+## Biome Injectors
+
+- [Introduction](Intro-To-Biome-Injectors)
+- [Biome Injector Types](Biome-Injector-Types)
+
 ## Features
 
 - [Configured Feature Types](Configured-Feature-Types)
