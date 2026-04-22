@@ -15,6 +15,7 @@
 - [Remove structure set entries](#remove_structure_set_entries)
 - [Set structure spawn condition](#set_structure_spawn_condition)
 - [Set pool aliases](#set_pool_aliases)
+- [Add structure templates(#add_structure_templates)
 
 ### Template Pools
 - [Add template pool elements](#add_template_pool_elements)
@@ -375,8 +376,6 @@ The `add_processor_list_processors` modifier adds structure processors to a proc
 
 ### `set_pool_aliases`
 
-**Only in 1.21 and above!**
-
 The `set_pool_aliases` modifier sets pool alias bindings for a given jigsaw structure.
 
 ```json
@@ -397,6 +396,14 @@ The `set_pool_aliases` modifier sets pool alias bindings for a given jigsaw stru
 - `structure`: A structure [[set|Terms-To-Know#object-set]].. **All referenced structures must be jigsaw structures, vanilla or Lithostitched!**
 - `pool_aliases`: The list of pool aliases to set for the structure.
 - `append`: Whether or not to append the pool aliases instead of overriding them. Defaults to true.
+
+---
+
+### `add_structure_templates`
+
+The `add_structure_templates` modifier allows adding structure templates to select non-Jigsaw structures.
+
+You can find more information on this modifier [here](Adding-Templates-to-Non-Jigsaw-Structures).
 
 ---
 
