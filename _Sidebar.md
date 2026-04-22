@@ -21,12 +21,12 @@
 
 - [Introduction](Intro-To-Worldgen-Modifiers)
 - [Worldgen Modifier Types](Worldgen-Modifier-Types)
-- [Regions](Regions)
 
 ## Biome Injectors
 
 - [Introduction](Intro-To-Biome-Injectors)
 - [Biome Injector Types](Biome-Injector-Types)
+- [Regions](Regions)
 
 ## Features
 
