@@ -68,9 +68,49 @@ The `replace_fully` injector fully swap out target biome(s) with a replacement b
 - `targets`: The target biome [[set|Terms-To-Know#object-set]].
 - `replacement`: The replacement biome.
 
+---
+
 ### `replace_partially`
-- `replace_partially`: Swap out a biome based on certain conditions.
-  - `targets`: The target biome set.
-  - `replacement`: The replacement biome.
-  - `parameters`: A map of density function ids or hardcoded climate names to a range of accepted values.
-  - `region`: An optional identifier of the required region, explained later.
+
+The `replace_partially` injector swap out target biome(s) with a replacement biome if certain conditions are met.
+
+```json
+{
+  "type": "lithostitched:replace_partially",
+  "dimension": "minecraft:overworld",
+  "targets": "minecraft:dark_forest",
+  "replacement": "minecraft:pale_garden",
+  "parameters": {
+    "erosion": {
+      "max_inclusive": -0.3
+    }
+  }
+}
+```
+
+- `targets`: The target biome [[set|Terms-To-Know#object-set]].
+- `replacement`: The replacement biome.
+- `parameters`: A [parameter map](Intro-To-Biome-Injectors#parameter-maps) to check.
+- `region`: An optional identifier of the required region, explained later.
+
+---
+
+### `dispatch_alternate_layout`
+
+The `dispatch_alternate_layout` injector redirects to another biome layout parameter list if the given parameters match.
+
+```json
+{
+  "type": "lithostitched:dispatch_alternate_layout",
+  "dimension": "minecraft:overworld",
+  "parameters": {},
+  "region": "my_mod:region_primary",
+  "points": [
+    // this would go on for awhile
+  ]
+}
+```
+
+- `parameters`: A [parameter map](Intro-To-Biome-Injectors#parameter-maps) to check.
+- `region`: An optional identifier of the required region, explained later.
+- `points`: A list of parameter objects, identical in format to dimension files.
