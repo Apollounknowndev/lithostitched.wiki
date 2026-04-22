@@ -8,7 +8,7 @@ Lithostitched adds a special system for injecting custom templates into the foll
 - Ruined Portal
 - Woodland Mansion
 
-Here's an example worldgen modifier using this system
+Here's an example worldgen modifier using this system:
 
 ```json
 {
