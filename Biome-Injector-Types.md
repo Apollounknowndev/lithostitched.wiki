@@ -31,6 +31,19 @@ The `add_points` injector directly appends parameter points into the base biome 
 
 The `force_placement` injector forces a biome to place if certain conditions are met.
 
+```json
+{
+  "type": "lithostitched:force_placement",
+  "dimension": "minecraft:overworld",
+  "parameters": {
+    "my_mod:infection_noise": {
+      "min_inclusive": 0.5
+    }
+  },
+  "biome": "my_mod:infection"
+}
+```
+
 - `parameters`: A [parameter map](Intro-To-Biome-Injectors#parameter-maps) to check.
 - `region`: An optional identifier of the required region, explained later.
 
