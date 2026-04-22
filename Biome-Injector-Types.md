@@ -31,15 +31,29 @@ The `add_points` injector directly appends parameter points into the base biome 
 
 The `force_placement` injector forces a biome to place if certain conditions are met.
 
-- `parameters`: A [parameter map](Intro-To-Biome-Injectors#parameter-maps).
+- `parameters`: A [parameter map](Intro-To-Biome-Injectors#parameter-maps) to check.
 - `region`: An optional identifier of the required region, explained later.
 
 ---
 
 ### `replace_fully`
-- `replace_fully`: Fully swap out a biome.
-  - `targets`: The target biome set.
-  - `replacement`: The replacement biome.
+
+The `replace_fully` injector fully swap out target biome(s) with a replacement biome.
+
+```json
+{
+  "type": "lithostitched:replace_fully",
+  "dimension": "minecraft:overworld",
+  "targets": [
+    "minecraft:sparse_jungle",
+    "minecraft:bamboo_jungle"
+  ],
+  "replacement": "minecraft:jungle"
+}
+```
+
+- `targets`: The target biome [[set|Terms-To-Know#object-set]].
+- `replacement`: The replacement biome.
 
 ### `replace_partially`
 - `replace_partially`: Swap out a biome based on certain conditions.
