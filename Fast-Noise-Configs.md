@@ -1,7 +1,5 @@
 Similar to how `noise` density functions in vanilla reference noise configs from the `worldgen/noise` registry, `fast_noise` density functions reference fast noise configs from the `lithostitched/fast_noise_config` registry.
 
-Fast noise configs are stored in the `lithostitched/fast_noise_config` folder of the `data/(namespace)` folder. This means that a fast noise config with the identifier `foo:bar` is stored in `data/foo/lithostitched/fast_noise_config/bar.json`.
-
 Here's an example fast noise config:
 
 ```json
