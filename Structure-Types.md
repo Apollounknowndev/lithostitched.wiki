@@ -35,7 +35,7 @@ It's very similar to the vanilla jigsaw structure, with the following changes:
 
 ### Delegating
 
-The `delegating` structure type only lets a structure be placed if the [spawn condition](Structure-Spawn-Conditions) passes.
+The `delegating` structure type allows extra features to be applied on any structure, Jigsaw or not.
 
 ```json
 {
@@ -56,4 +56,4 @@ The `delegating` structure type only lets a structure be placed if the [spawn co
 ```
 
 - `delegate`: The delegate structure. Has to be an inlined structure.
-- `spawn_condition`: The spawn condition for the structure. See the structure conditions page for details.
+- `spawn_condition`: The [spawn condition](Placement-Conditions) for the structure. 
