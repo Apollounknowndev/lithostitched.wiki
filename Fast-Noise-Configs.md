@@ -14,3 +14,16 @@ Here's an example fast noise config:
   "jitter": 1
 }
 ```
+
+All fast noise configs have a `type` field, a float `frequency`, and an optional int `salt`.
+- `cellular`
+  - `jitter`: How much to jitter the cells. A float between -1 and 1.
+  - `distance_function`: The distance function to use. Accepted values: `euclidean`, `euclidean_squared`, `manhattan`, `hybrid`
+  - `return_type`: The value to return. Accepted values: `cell_value`, `distance`, `distance_2`, `distance_2_add`, `distance_2_sub`, `distance_2_mul`, `distance_2_div`
+- `perlin`
+  - Not sure why you would use this, but it's here lmao
+- `simplex`
+  - `fractal_type`:  The fractal type to use. Accepted values: `none`, `fbm`, `ridged`, `ping_pong`, `domain_warp_progressive`, `domain_warp_independent`
+  - `octaves`: Optional non-negative int.
+  - `lacunarity`: Optional float.
+  - `gain`: Optional float.
