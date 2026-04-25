@@ -4,7 +4,7 @@ The `delegating` pool element type holds all custom pool element functionality i
 
 ```json
 {
-  "element_type": "lithostitched:limited",
+  "element_type": "lithostitched:delegating",
   "delegate": {
     "element_type": "minecraft:single_pool_element",
     "projection": "rigid",
