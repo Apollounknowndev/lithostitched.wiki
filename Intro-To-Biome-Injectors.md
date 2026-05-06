@@ -24,7 +24,7 @@ Here's an example biome injector:
 All biome injectors have three fields:
 
 - `type`: The id of the biome injector type.
-- `priority`: The priority of the injector. Injectors of a given type are applied in ascending order, meaning injectors with low `priority` values will apply before injectors of higher `priority` values.
+- `priority`: The priority of the injector. Injectors of a given type are applied in ascending order, meaning injectors with low `priority` values will apply before injectors of higher `priority` values. The value defaults to 1000.
 - `dimension`: The dimension to apply the biome injector to.
 
 Further fields are defined based on the biome injector type.
