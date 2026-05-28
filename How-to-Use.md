@@ -18,6 +18,7 @@ repositories {
 
 
 // Add the mod as a dependency in the `dependencies` block
+// Note that I've dropped the `1.` in `1.21.1`
 dependencies {
     modImplementation "maven.modrinth:lithostitched:1.7.9-fabric-21.1"
 }
